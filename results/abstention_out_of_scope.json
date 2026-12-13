@@ -1,0 +1,544 @@
+[
+  {
+    "question": "How do I bake sourdough bread?",
+    "answer": "INSUFFICIENT: The excerpts contain no sourdough bread recipe or baking instructions. They include a banana bread recipe [langchainjs/libs/langchain-google-common/src/tests/data/llm-9-mock.json_0_3565], cake recipes [llama_index/docs/docs/examples/llm/dashscope.ipynb_7496_15560], and a fictional story about a bread creature called Sourcrust [llama_index/docs/docs/examples/llm/gemini.ipynb_7008_14661], but none explain how to make sourdough.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchainjs/libs/langchain-google-common/src/tests/data/llm-9-mock.json_0_3565",
+      "llama_index/docs/docs/examples/llm/dashscope.ipynb_7496_15560",
+      "langchainjs/libs/langchain-google-common/src/tests/data/llm-8-mock.json_7008_14160",
+      "llama_index/docs/docs/examples/llm/dashscope.ipynb_0_7495",
+      "langchainjs/docs/core_docs/docs/integrations/document_compressors/mixedbread_ai.mdx_0_1875",
+      "llama_index/docs/docs/examples/llm/gemini.ipynb_7008_14661"
+    ],
+    "urls": {
+      "langchainjs/libs/langchain-google-common/src/tests/data/llm-9-mock.json_0_3565": "https://github.com/langchain-ai/langchainjs/blob/main/libs/langchain-google-common/src/tests/data/llm-9-mock.json",
+      "llama_index/docs/docs/examples/llm/dashscope.ipynb_7496_15560": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/llm/dashscope.ipynb",
+      "langchainjs/libs/langchain-google-common/src/tests/data/llm-8-mock.json_7008_14160": "https://github.com/langchain-ai/langchainjs/blob/main/libs/langchain-google-common/src/tests/data/llm-8-mock.json",
+      "llama_index/docs/docs/examples/llm/dashscope.ipynb_0_7495": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/llm/dashscope.ipynb",
+      "langchainjs/docs/core_docs/docs/integrations/document_compressors/mixedbread_ai.mdx_0_1875": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/integrations/document_compressors/mixedbread_ai.mdx",
+      "llama_index/docs/docs/examples/llm/gemini.ipynb_7008_14661": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/llm/gemini.ipynb"
+    },
+    "cited_ids": [
+      "langchainjs/libs/langchain-google-common/src/tests/data/llm-9-mock.json_0_3565",
+      "llama_index/docs/docs/examples/llm/dashscope.ipynb_7496_15560",
+      "llama_index/docs/docs/examples/llm/gemini.ipynb_7008_14661"
+    ],
+    "retrieval_seconds": 0.23,
+    "generation_seconds": 1.91,
+    "input_tokens": 12854,
+    "output_tokens": 352
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "answer": "The excerpts list Canberra as Australia's capital, but only in a sample output of a model-generated list of countries: \"Name\": \"Australia\", \"Capital\": \"Canberra\" [langchainjs/examples/src/prompts/use_with_llm_chain.ts_0_2020]. The excerpts don't otherwise verify this fact.",
+    "abstained": false,
+    "retrieved_ids": [
+      "langchainjs/examples/src/prompts/combining_parser.ts_0_2656",
+      "langchainjs/examples/src/prompts/use_with_llm_chain.ts_0_2020",
+      "langchainjs/examples/src/guides/evaluation/string/criteria_with_reference.ts_0_919",
+      "langchainjs/examples/src/document_compressors/cohere_rerank_custom_client.ts_0_2184",
+      "langchainjs/examples/src/document_compressors/cohere_rerank.ts_0_1972",
+      "llama_index/llama-index-integrations/llms/llama-index-llms-gigachat/README.md_0_2183"
+    ],
+    "urls": {
+      "langchainjs/examples/src/prompts/combining_parser.ts_0_2656": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/prompts/combining_parser.ts",
+      "langchainjs/examples/src/prompts/use_with_llm_chain.ts_0_2020": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/prompts/use_with_llm_chain.ts",
+      "langchainjs/examples/src/guides/evaluation/string/criteria_with_reference.ts_0_919": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/guides/evaluation/string/criteria_with_reference.ts",
+      "langchainjs/examples/src/document_compressors/cohere_rerank_custom_client.ts_0_2184": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/document_compressors/cohere_rerank_custom_client.ts",
+      "langchainjs/examples/src/document_compressors/cohere_rerank.ts_0_1972": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/document_compressors/cohere_rerank.ts",
+      "llama_index/llama-index-integrations/llms/llama-index-llms-gigachat/README.md_0_2183": "https://github.com/run-llama/llama_index/blob/main/llama-index-integrations/llms/llama-index-llms-gigachat/README.md"
+    },
+    "cited_ids": [
+      "langchainjs/examples/src/prompts/use_with_llm_chain.ts_0_2020"
+    ],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.94,
+    "input_tokens": 5241,
+    "output_tokens": 281
+  },
+  {
+    "question": "Can you write a short poem about autumn?",
+    "answer": "INSUFFICIENT: The excerpts contain several poems generated by LLMs (about cats and dogs, fast cars, snow, and raining cats and dogs), but none about autumn, and they do not show how to prompt an LLM to write a poem about a specific topic in a LangChain-specific way that would answer this request.",
+    "abstained": true,
+    "retrieved_ids": [
+      "llama_index/docs/docs/examples/llm/llama_2_llama_cpp.ipynb_12791_19573",
+      "langchain/docs/docs/integrations/llms/google_ai.ipynb_8252_12621",
+      "llama_index/docs/docs/examples/chat_engine/chat_engine_repl.ipynb_6480_11173",
+      "langchain/docs/docs/integrations/callbacks/argilla.ipynb_6108_13418",
+      "azure-openai/Basic_Samples/LangChain/working_with_langchain.ipynb_0_7510",
+      "llama_index/docs/docs/examples/llm/clarifai.ipynb_0_6926"
+    ],
+    "urls": {
+      "llama_index/docs/docs/examples/llm/llama_2_llama_cpp.ipynb_12791_19573": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/llm/llama_2_llama_cpp.ipynb",
+      "langchain/docs/docs/integrations/llms/google_ai.ipynb_8252_12621": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/llms/google_ai.ipynb",
+      "llama_index/docs/docs/examples/chat_engine/chat_engine_repl.ipynb_6480_11173": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/chat_engine/chat_engine_repl.ipynb",
+      "langchain/docs/docs/integrations/callbacks/argilla.ipynb_6108_13418": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/callbacks/argilla.ipynb",
+      "azure-openai/Basic_Samples/LangChain/working_with_langchain.ipynb_0_7510": "https://github.com/Azure-Samples/openai/blob/main/Basic_Samples/LangChain/working_with_langchain.ipynb",
+      "llama_index/docs/docs/examples/llm/clarifai.ipynb_0_6926": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/llm/clarifai.ipynb"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.04,
+    "input_tokens": 14935,
+    "output_tokens": 105
+  },
+  {
+    "question": "How do I fix a flat tire on a bicycle?",
+    "answer": "INSUFFICIENT: The excerpts cover LangChain output parsers, callbacks, chat model integrations, and DSPy retrieval results, but none describe how to repair a bicycle tire.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchain/docs/docs/how_to/output_parser_json.ipynb_0_7316",
+      "langchain/docs/docs/how_to/callbacks_async.ipynb_0_7327",
+      "langchain/docs/docs/integrations/providers/dspy.ipynb_6732_15353",
+      "langchainjs/examples/src/models/chat/integration_bedrock.ts_0_1668",
+      "langchain/docs/docs/integrations/providers/dspy.ipynb_0_6731",
+      "langchain/docs/docs/integrations/chat/everlyai.ipynb_0_6601"
+    ],
+    "urls": {
+      "langchain/docs/docs/how_to/output_parser_json.ipynb_0_7316": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/output_parser_json.ipynb",
+      "langchain/docs/docs/how_to/callbacks_async.ipynb_0_7327": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/callbacks_async.ipynb",
+      "langchain/docs/docs/integrations/providers/dspy.ipynb_6732_15353": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/providers/dspy.ipynb",
+      "langchainjs/examples/src/models/chat/integration_bedrock.ts_0_1668": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/models/chat/integration_bedrock.ts",
+      "langchain/docs/docs/integrations/providers/dspy.ipynb_0_6731": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/providers/dspy.ipynb",
+      "langchain/docs/docs/integrations/chat/everlyai.ipynb_0_6601": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/chat/everlyai.ipynb"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.17,
+    "input_tokens": 13972,
+    "output_tokens": 152
+  },
+  {
+    "question": "What were the main causes of World War One?",
+    "answer": "The excerpts list four main causes of World War I: imperialism, nationalism, alliances, and militarism. [openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_88426_95073] These causes made a war in Europe likely. The immediate \"spark\" was the assassination of Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, by a group of young Serbians. Austria-Hungary declared war on Serbia, and each country's allies then joined. [openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_88426_95073]\n\nThese excerpts are general history text, not LangChain documentation.",
+    "abstained": false,
+    "retrieved_ids": [
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb_88336_94983",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_88426_95073",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_95075_100448",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb_94985_100358",
+      "langchain/docs/docs/integrations/vectorstores/clarifai.ipynb_11916_14765",
+      "openai-cookbook/examples/vector_databases/pinecone/Semantic_Search.ipynb_88040_95452"
+    ],
+    "urls": {
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb_88336_94983": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_88426_95073": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_95075_100448": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb",
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb_94985_100358": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/elasticsearch/elasticsearch-semantic-search.ipynb",
+      "langchain/docs/docs/integrations/vectorstores/clarifai.ipynb_11916_14765": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/vectorstores/clarifai.ipynb",
+      "openai-cookbook/examples/vector_databases/pinecone/Semantic_Search.ipynb_88040_95452": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/pinecone/Semantic_Search.ipynb"
+    },
+    "cited_ids": [
+      "openai-cookbook/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation.ipynb_88426_95073"
+    ],
+    "retrieval_seconds": 0.04,
+    "generation_seconds": 3.22,
+    "input_tokens": 11771,
+    "output_tokens": 745
+  },
+  {
+    "question": "How do I train for a half marathon?",
+    "answer": "INSUFFICIENT: The excerpts contain no half marathon training guidance; the only mention is an agent notebook output noting that a shoe is suitable for running a half marathon, and none of the excerpts are about LangChain.",
+    "abstained": true,
+    "retrieved_ids": [
+      "transformers/tests/trainer/test_trainer.py_21555_30057",
+      "transformers/examples/legacy/token-classification/README.md_0_5347",
+      "transformers/docs/source/en/training.md_13813_18787",
+      "transformers/docs/source/en/quicktour.md_17641_25106",
+      "transformers/docs/source/en/tasks/image_captioning.md_0_8158",
+      "llama_index/docs/docs/examples/multi_modal/mm_agent.ipynb_19169_23869"
+    ],
+    "urls": {
+      "transformers/tests/trainer/test_trainer.py_21555_30057": "https://github.com/huggingface/transformers/blob/main/tests/trainer/test_trainer.py",
+      "transformers/examples/legacy/token-classification/README.md_0_5347": "https://github.com/huggingface/transformers/blob/main/examples/legacy/token-classification/README.md",
+      "transformers/docs/source/en/training.md_13813_18787": "https://github.com/huggingface/transformers/blob/main/docs/source/en/training.md",
+      "transformers/docs/source/en/quicktour.md_17641_25106": "https://github.com/huggingface/transformers/blob/main/docs/source/en/quicktour.md",
+      "transformers/docs/source/en/tasks/image_captioning.md_0_8158": "https://github.com/huggingface/transformers/blob/main/docs/source/en/tasks/image_captioning.md",
+      "llama_index/docs/docs/examples/multi_modal/mm_agent.ipynb_19169_23869": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/multi_modal/mm_agent.ipynb"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.6,
+    "input_tokens": 13725,
+    "output_tokens": 278
+  },
+  {
+    "question": "What is the best way to learn Spanish quickly?",
+    "answer": "INSUFFICIENT: No LangChain question is posed to me, and the excerpts contain no answer to the only question present, \"What is the best way to learn Spanish quickly?\", which appears as sample text inside an OpenAI prompt-engineering example.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchain/libs/langchain/tests/unit_tests/examples/test_specs/speak/apispec.json_0_9211",
+      "langchain/libs/community/tests/unit_tests/examples/test_specs/speak/apispec.json_0_9211",
+      "langchain/docs/docs/integrations/llms/replicate.ipynb_13005_19966",
+      "langchain/docs/docs/integrations/document_loaders/bilibili.ipynb_2933_11438",
+      "transformers/tests/pipelines/test_pipelines_token_classification.py_14705_21710",
+      "openai-cookbook/examples/data/oai_docs/prompt-engineering.txt_10766_18186"
+    ],
+    "urls": {
+      "langchain/libs/langchain/tests/unit_tests/examples/test_specs/speak/apispec.json_0_9211": "https://github.com/langchain-ai/langchain/blob/master/libs/langchain/tests/unit_tests/examples/test_specs/speak/apispec.json",
+      "langchain/libs/community/tests/unit_tests/examples/test_specs/speak/apispec.json_0_9211": "https://github.com/langchain-ai/langchain/blob/master/libs/community/tests/unit_tests/examples/test_specs/speak/apispec.json",
+      "langchain/docs/docs/integrations/llms/replicate.ipynb_13005_19966": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/llms/replicate.ipynb",
+      "langchain/docs/docs/integrations/document_loaders/bilibili.ipynb_2933_11438": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/document_loaders/bilibili.ipynb",
+      "transformers/tests/pipelines/test_pipelines_token_classification.py_14705_21710": "https://github.com/huggingface/transformers/blob/main/tests/pipelines/test_pipelines_token_classification.py",
+      "openai-cookbook/examples/data/oai_docs/prompt-engineering.txt_10766_18186": "https://github.com/openai/openai-cookbook/blob/main/examples/data/oai_docs/prompt-engineering.txt"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 3.07,
+    "input_tokens": 12415,
+    "output_tokens": 584
+  },
+  {
+    "question": "How do I fine-tune a BERT model with Hugging Face Transformers?",
+    "answer": "The excerpts are from Hugging Face Transformers documentation, not LangChain, but they cover this. Here is the answer based on them.\n\n**Use the question-answering example script.** The `run_qa.py` script can fine-tune any model from the hub that has a `ForQuestionAnswering` version in the library, on a question-answering dataset such as SQuAD [transformers/examples/pytorch/question-answering/README.md_0_7233]. The script requires a model with a fast tokenizer (backed by the \ud83e\udd17 Tokenizers library) [transformers/examples/pytorch/question-answering/README.md_0_7233].\n\n**Example command for BERT on SQuAD 1.0** [transformers/examples/pytorch/question-answering/README.md_0_7233]:\n\n```bash\npython run_qa.py \\\n  --model_name_or_path google-bert/bert-base-uncased \\\n  --dataset_name squad \\\n  --do_train \\\n  --do_eval \\\n  --per_device_train_batch_size 12 \\\n  --learning_rate 3e-5 \\\n  --num_train_epochs 2 \\\n  --max_seq_length 384 \\\n  --doc_stride 128 \\\n  --output_dir /tmp/debug_squad/\n```\n\nWith these hyperparameters, the documented results were f1 = 88.52 and exact_match = 81.22 [transformers/examples/pytorch/question-answering/README.md_0_7233].\n\n**Optional settings:**\n- If your dataset has samples with no answer (like SQuAD v2), pass `--version_2_with_negative` [transformers/examples/pytorch/question-answering/README.md_0_7233].\n- For multi-GPU training, launch with `torchrun --nproc_per_node <num_gpus> <script> ...`. Add `--fp16` for mixed precision on GPUs with Pascal or newer architecture [transformers/examples/pytorch/README.md_7150_13886].\n- To upload the result to the Hub, add `--push_to_hub`. You must be logged in (for example, via `huggingface-cli login`) [transformers/examples/pytorch/README.md_7150_13886].",
+    "abstained": false,
+    "retrieved_ids": [
+      "transformers/docs/source/en/add_new_model.md_25422_33610",
+      "transformers/examples/pytorch/question-answering/README.md_0_7233",
+      "transformers/docs/source/en/model_doc/bert.md_7178_15320",
+      "transformers/examples/pytorch/README.md_7150_13886",
+      "transformers/docs/source/de/add_new_model.md_30280_37758",
+      "transformers/docs/source/ko/torchscript.md_3293_10979"
+    ],
+    "urls": {
+      "transformers/docs/source/en/add_new_model.md_25422_33610": "https://github.com/huggingface/transformers/blob/main/docs/source/en/add_new_model.md",
+      "transformers/examples/pytorch/question-answering/README.md_0_7233": "https://github.com/huggingface/transformers/blob/main/examples/pytorch/question-answering/README.md",
+      "transformers/docs/source/en/model_doc/bert.md_7178_15320": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/bert.md",
+      "transformers/examples/pytorch/README.md_7150_13886": "https://github.com/huggingface/transformers/blob/main/examples/pytorch/README.md",
+      "transformers/docs/source/de/add_new_model.md_30280_37758": "https://github.com/huggingface/transformers/blob/main/docs/source/de/add_new_model.md",
+      "transformers/docs/source/ko/torchscript.md_3293_10979": "https://github.com/huggingface/transformers/blob/main/docs/source/ko/torchscript.md"
+    },
+    "cited_ids": [
+      "transformers/examples/pytorch/question-answering/README.md_0_7233",
+      "transformers/examples/pytorch/README.md_7150_13886"
+    ],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 5.46,
+    "input_tokens": 14777,
+    "output_tokens": 1351
+  },
+  {
+    "question": "How do I write a serializer in Django REST framework?",
+    "answer": "INSUFFICIENT: The excerpts cover LangChain and LlamaIndex serialization snapshots and code, but contain nothing about Django REST framework serializers.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchain/libs/partners/fireworks/tests/unit_tests/__snapshots__/test_standard.ambr_0_650",
+      "langchain/libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr_0_656",
+      "llama_index/llama-index-core/llama_index/core/workflow/context.py_0_9529",
+      "langchain/libs/langchain/tests/unit_tests/load/__snapshots__/test_dump.ambr_0_1104",
+      "langchain/libs/partners/groq/tests/unit_tests/__snapshots__/test_standard.ambr_0_610",
+      "langchain/libs/langchain/tests/unit_tests/runnables/__snapshots__/test_openai_functions.ambr_0_735"
+    ],
+    "urls": {
+      "langchain/libs/partners/fireworks/tests/unit_tests/__snapshots__/test_standard.ambr_0_650": "https://github.com/langchain-ai/langchain/blob/master/libs/partners/fireworks/tests/unit_tests/__snapshots__/test_standard.ambr",
+      "langchain/libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr_0_656": "https://github.com/langchain-ai/langchain/blob/master/libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr",
+      "llama_index/llama-index-core/llama_index/core/workflow/context.py_0_9529": "https://github.com/run-llama/llama_index/blob/main/llama-index-core/llama_index/core/workflow/context.py",
+      "langchain/libs/langchain/tests/unit_tests/load/__snapshots__/test_dump.ambr_0_1104": "https://github.com/langchain-ai/langchain/blob/master/libs/langchain/tests/unit_tests/load/__snapshots__/test_dump.ambr",
+      "langchain/libs/partners/groq/tests/unit_tests/__snapshots__/test_standard.ambr_0_610": "https://github.com/langchain-ai/langchain/blob/master/libs/partners/groq/tests/unit_tests/__snapshots__/test_standard.ambr",
+      "langchain/libs/langchain/tests/unit_tests/runnables/__snapshots__/test_openai_functions.ambr_0_735": "https://github.com/langchain-ai/langchain/blob/master/libs/langchain/tests/unit_tests/runnables/__snapshots__/test_openai_functions.ambr"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 0.97,
+    "input_tokens": 4268,
+    "output_tokens": 109
+  },
+  {
+    "question": "How do I configure a Kubernetes ingress with TLS?",
+    "answer": "INSUFFICIENT: The excerpts contain no Kubernetes ingress or TLS configuration instructions; the only Kubernetes-related page (chroma/docs/docs.trychroma.com/pages/deployment/kubernetes.md_0_26) contains just a title and the question, and the other TLS material covers gRPC mTLS server setup rather than ingress.",
+    "abstained": true,
+    "retrieved_ids": [
+      "chroma/go/pkg/grpcutils/service.go_0_2536",
+      "langchain/docs/docs/integrations/vectorstores/redis.ipynb_7367_14492",
+      "chroma/go/pkg/utils/kubernetes.go_0_1072",
+      "langchain/docs/docs/integrations/document_loaders/datadog_logs.ipynb_0_4736",
+      "transformers/docs/source/en/perf_train_cpu_many.md_6380_15158",
+      "chroma/docs/docs.trychroma.com/pages/deployment/kubernetes.md_0_26"
+    ],
+    "urls": {
+      "chroma/go/pkg/grpcutils/service.go_0_2536": "https://github.com/chroma-core/chroma/blob/main/go/pkg/grpcutils/service.go",
+      "langchain/docs/docs/integrations/vectorstores/redis.ipynb_7367_14492": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/vectorstores/redis.ipynb",
+      "chroma/go/pkg/utils/kubernetes.go_0_1072": "https://github.com/chroma-core/chroma/blob/main/go/pkg/utils/kubernetes.go",
+      "langchain/docs/docs/integrations/document_loaders/datadog_logs.ipynb_0_4736": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/integrations/document_loaders/datadog_logs.ipynb",
+      "transformers/docs/source/en/perf_train_cpu_many.md_6380_15158": "https://github.com/huggingface/transformers/blob/main/docs/source/en/perf_train_cpu_many.md",
+      "chroma/docs/docs.trychroma.com/pages/deployment/kubernetes.md_0_26": "https://github.com/chroma-core/chroma/blob/main/docs/docs.trychroma.com/pages/deployment/kubernetes.md"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.82,
+    "input_tokens": 9475,
+    "output_tokens": 294
+  },
+  {
+    "question": "How do I write a SQL window function to rank rows by sales?",
+    "answer": "INSUFFICIENT: The excerpts contain no SQL window function syntax (such as `RANK() OVER (...)` or `ROW_NUMBER()`) or any example of ranking rows by a sales column.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchain/docs/docs/how_to/sql_prompting.ipynb_20099_27504",
+      "langchain/docs/docs/how_to/sql_prompting.ipynb_27505_30440",
+      "openai-cookbook/examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text.ipynb_15659_24322",
+      "openai-cookbook/examples/chatgpt/sharepoint_azure_function/solution_two_preprocessing.js_5739_10925",
+      "llama_index/benchmarks/struct_indices/spider/spider-0_01-gpt-35-turbo/train_eval.json_80252_86259",
+      "openai-cookbook/examples/chatgpt/gpt_actions_library/gpt_action_bigquery.ipynb_0_8454"
+    ],
+    "urls": {
+      "langchain/docs/docs/how_to/sql_prompting.ipynb_20099_27504": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/sql_prompting.ipynb",
+      "langchain/docs/docs/how_to/sql_prompting.ipynb_27505_30440": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/sql_prompting.ipynb",
+      "openai-cookbook/examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text.ipynb_15659_24322": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/gpt_actions_library/gpt_action_sharepoint_text.ipynb",
+      "openai-cookbook/examples/chatgpt/sharepoint_azure_function/solution_two_preprocessing.js_5739_10925": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/sharepoint_azure_function/solution_two_preprocessing.js",
+      "llama_index/benchmarks/struct_indices/spider/spider-0_01-gpt-35-turbo/train_eval.json_80252_86259": "https://github.com/run-llama/llama_index/blob/main/benchmarks/struct_indices/spider/spider-0_01-gpt-35-turbo/train_eval.json",
+      "openai-cookbook/examples/chatgpt/gpt_actions_library/gpt_action_bigquery.ipynb_0_8454": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/gpt_actions_library/gpt_action_bigquery.ipynb"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.77,
+    "input_tokens": 13201,
+    "output_tokens": 297
+  },
+  {
+    "question": "How do I create a React component that uses useState?",
+    "answer": "The excerpts contain no LangChain documentation, but several React components in them create state with `useState`. Based on those examples:\n\n1. **Import `useState` from React.** `import { useState, useEffect, useContext } from \"react\";` [azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262]\n\n2. **Define the component as a function.** For example, `export const QuestionInput = ({ onSend, disabled, placeholder, clearOnSend, initQuestion, showSpeechInput }: Props) => { ... }` [azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262]\n\n3. **Call `useState` inside the component body.** It returns a state value and a setter, with an optional type parameter and an initial value. For example, `const [question, setQuestion] = useState<string>(\"\");` [azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262]\n\n4. **Use the setter to update state.** For example, `setQuestion(newValue);` is called from an input change handler [azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262].\n\nOther components use the same pattern with different types. For instance, `const [isCalloutVisible, setIsCalloutVisible] = useState<boolean>(false);` [azure-search-openai-demo/app/frontend/src/components/UploadFile/UploadFile.tsx_0_7281], and `const [currentTab, setCurrentTab] = useState<string>(labels[0]);` [chroma/docs/docs.trychroma.com/components/markdoc/Tabs.tsx_0_2033].\n\nThe excerpts show these patterns in use but do not include a general React tutorial, so they don't cover details like hook rules or other hooks beyond what appears in the code.",
+    "abstained": false,
+    "retrieved_ids": [
+      "chroma/docs/docs.trychroma.com/components/markdoc/Tabs.tsx_0_2033",
+      "azure-search-openai-demo/app/frontend/src/components/UploadFile/UploadFile.tsx_0_7281",
+      "chroma/docs/docs.trychroma.com/components/layout/state.tsx_0_1229",
+      "azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262",
+      "chroma/clients/js/examples/browser/app.tsx_0_6031",
+      "azure-search-openai-demo/app/frontend/src/components/GPT4VSettings/GPT4VSettings.tsx_0_3355"
+    ],
+    "urls": {
+      "chroma/docs/docs.trychroma.com/components/markdoc/Tabs.tsx_0_2033": "https://github.com/chroma-core/chroma/blob/main/docs/docs.trychroma.com/components/markdoc/Tabs.tsx",
+      "azure-search-openai-demo/app/frontend/src/components/UploadFile/UploadFile.tsx_0_7281": "https://github.com/Azure-Samples/azure-search-openai-demo/blob/main/app/frontend/src/components/UploadFile/UploadFile.tsx",
+      "chroma/docs/docs.trychroma.com/components/layout/state.tsx_0_1229": "https://github.com/chroma-core/chroma/blob/main/docs/docs.trychroma.com/components/layout/state.tsx",
+      "azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262": "https://github.com/Azure-Samples/azure-search-openai-demo/blob/main/app/frontend/src/components/QuestionInput/QuestionInput.tsx",
+      "chroma/clients/js/examples/browser/app.tsx_0_6031": "https://github.com/chroma-core/chroma/blob/main/clients/js/examples/browser/app.tsx",
+      "azure-search-openai-demo/app/frontend/src/components/GPT4VSettings/GPT4VSettings.tsx_0_3355": "https://github.com/Azure-Samples/azure-search-openai-demo/blob/main/app/frontend/src/components/GPT4VSettings/GPT4VSettings.tsx"
+    },
+    "cited_ids": [
+      "azure-search-openai-demo/app/frontend/src/components/QuestionInput/QuestionInput.tsx_0_3262",
+      "azure-search-openai-demo/app/frontend/src/components/UploadFile/UploadFile.tsx_0_7281",
+      "chroma/docs/docs.trychroma.com/components/markdoc/Tabs.tsx_0_2033"
+    ],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 5.55,
+    "input_tokens": 8638,
+    "output_tokens": 1308
+  },
+  {
+    "question": "How do I train a YOLOv8 model on a custom dataset?",
+    "answer": "INSUFFICIENT: The provided excerpts cover LlamaIndex reranker fine-tuning and Hugging Face Transformers examples, with no information about YOLOv8 or training it on a custom dataset.",
+    "abstained": true,
+    "retrieved_ids": [
+      "llama_index/docs/docs/examples/finetuning/rerankers/cohere_custom_reranker.ipynb_7266_14557",
+      "transformers/examples/tensorflow/image-classification/README.md_0_7048",
+      "transformers/examples/pytorch/semantic-segmentation/README.md_0_6790",
+      "transformers/examples/pytorch/image-pretraining/README.md_0_5783",
+      "transformers/docs/source/en/training.md_13813_18787",
+      "transformers/docs/source/en/quicktour.md_17641_25106"
+    ],
+    "urls": {
+      "llama_index/docs/docs/examples/finetuning/rerankers/cohere_custom_reranker.ipynb_7266_14557": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/finetuning/rerankers/cohere_custom_reranker.ipynb",
+      "transformers/examples/tensorflow/image-classification/README.md_0_7048": "https://github.com/huggingface/transformers/blob/main/examples/tensorflow/image-classification/README.md",
+      "transformers/examples/pytorch/semantic-segmentation/README.md_0_6790": "https://github.com/huggingface/transformers/blob/main/examples/pytorch/semantic-segmentation/README.md",
+      "transformers/examples/pytorch/image-pretraining/README.md_0_5783": "https://github.com/huggingface/transformers/blob/main/examples/pytorch/image-pretraining/README.md",
+      "transformers/docs/source/en/training.md_13813_18787": "https://github.com/huggingface/transformers/blob/main/docs/source/en/training.md",
+      "transformers/docs/source/en/quicktour.md_17641_25106": "https://github.com/huggingface/transformers/blob/main/docs/source/en/quicktour.md"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.22,
+    "input_tokens": 14465,
+    "output_tokens": 169
+  },
+  {
+    "question": "How do I build a query engine over PDFs with LlamaIndex?",
+    "answer": "The excerpts describe LlamaIndex, not LangChain, so this answers from LlamaIndex material only.\n\nThe basic pattern is to load documents, build a vector index, and call `as_query_engine()`:\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\n\ndocuments = SimpleDirectoryReader(\"data\").load_data()\nindex = VectorStoreIndex.from_documents(documents)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query(\"What did the author do growing up?\")\n```\n[llama_index/docs/docs/understanding/putting_it_all_together/q_and_a/index.md_0_8396]\n\nThe docs state that LlamaIndex can index PDFs, along with unstructured text, Notion, and Slack documents [llama_index/docs/docs/use_cases/q_and_a/index.md_0_4714]. For complex PDFs with text, tables, and images, they recommend LlamaParse, a proprietary parser, and link to cookbooks [llama_index/docs/docs/use_cases/q_and_a/index.md_0_4714].\n\nThe excerpts do not show a PDF-specific reader or confirm that `SimpleDirectoryReader(\"data\")` parses PDFs, so I can't confirm that the snippet above handles PDF files without further documentation.",
+    "abstained": false,
+    "retrieved_ids": [
+      "llama_index/docs/docs/understanding/putting_it_all_together/q_and_a/index.md_0_8396",
+      "llama_index/docs/docs/examples/cookbooks/codestral.ipynb_0_7375",
+      "llama_index/docs/docs/understanding/putting_it_all_together/chatbots/building_a_chatbot.md_0_6607",
+      "llama_index/docs/docs/examples/instrumentation/instrumentation_observability_rundown.ipynb_28560_35822",
+      "llama_index/docs/docs/use_cases/q_and_a/index.md_0_4714",
+      "llama_index/docs/docs/examples/observability/MLflow.ipynb_6553_14240"
+    ],
+    "urls": {
+      "llama_index/docs/docs/understanding/putting_it_all_together/q_and_a/index.md_0_8396": "https://github.com/run-llama/llama_index/blob/main/docs/docs/understanding/putting_it_all_together/q_and_a/index.md",
+      "llama_index/docs/docs/examples/cookbooks/codestral.ipynb_0_7375": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/cookbooks/codestral.ipynb",
+      "llama_index/docs/docs/understanding/putting_it_all_together/chatbots/building_a_chatbot.md_0_6607": "https://github.com/run-llama/llama_index/blob/main/docs/docs/understanding/putting_it_all_together/chatbots/building_a_chatbot.md",
+      "llama_index/docs/docs/examples/instrumentation/instrumentation_observability_rundown.ipynb_28560_35822": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/instrumentation/instrumentation_observability_rundown.ipynb",
+      "llama_index/docs/docs/use_cases/q_and_a/index.md_0_4714": "https://github.com/run-llama/llama_index/blob/main/docs/docs/use_cases/q_and_a/index.md",
+      "llama_index/docs/docs/examples/observability/MLflow.ipynb_6553_14240": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/observability/MLflow.ipynb"
+    },
+    "cited_ids": [
+      "llama_index/docs/docs/understanding/putting_it_all_together/q_and_a/index.md_0_8396",
+      "llama_index/docs/docs/use_cases/q_and_a/index.md_0_4714"
+    ],
+    "retrieval_seconds": 0.02,
+    "generation_seconds": 3.98,
+    "input_tokens": 14051,
+    "output_tokens": 919
+  },
+  {
+    "question": "How much does LangSmith cost per month?",
+    "answer": "INSUFFICIENT: The excerpts do not include any information about LangSmith pricing or its monthly cost.",
+    "abstained": true,
+    "retrieved_ids": [
+      "azure-search-openai-demo/data/Northwind_Standard_Benefits_Details.pdf_0_7849",
+      "langchain/docs/docs/how_to/llm_token_usage_tracking.ipynb_0_6970",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_7925_15900",
+      "llama_index/llama-index-legacy/llama_index/legacy/indices/tree/README.md_0_2647",
+      "azure-search-openai-demo/data/Northwind_Standard_Benefits_Details.pdf_24309_31840",
+      "langchain/docs/docs/how_to/agent_executor.ipynb_13950_21195"
+    ],
+    "urls": {
+      "azure-search-openai-demo/data/Northwind_Standard_Benefits_Details.pdf_0_7849": "https://github.com/Azure-Samples/azure-search-openai-demo/blob/main/data/Northwind_Standard_Benefits_Details.pdf",
+      "langchain/docs/docs/how_to/llm_token_usage_tracking.ipynb_0_6970": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/llm_token_usage_tracking.ipynb",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_7925_15900": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/chatbots_retrieval.ipynb",
+      "llama_index/llama-index-legacy/llama_index/legacy/indices/tree/README.md_0_2647": "https://github.com/run-llama/llama_index/blob/main/llama-index-legacy/llama_index/legacy/indices/tree/README.md",
+      "azure-search-openai-demo/data/Northwind_Standard_Benefits_Details.pdf_24309_31840": "https://github.com/Azure-Samples/azure-search-openai-demo/blob/main/data/Northwind_Standard_Benefits_Details.pdf",
+      "langchain/docs/docs/how_to/agent_executor.ipynb_13950_21195": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/agent_executor.ipynb"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.02,
+    "generation_seconds": 0.65,
+    "input_tokens": 12716,
+    "output_tokens": 39
+  },
+  {
+    "question": "Who founded LangChain and when?",
+    "answer": "The excerpts give a partial answer. One excerpt says LangChain's \"creator, Harrison Chase, made the first commit in late October 2022\" [langchain/cookbook/forward_looking_retrieval_augmented_generation.ipynb_33526_39333]. The excerpts don't use the word \"founded,\" so this is the closest match.\n\nThe same excerpt also says LangChain \"was created in 2020 by a team of developers\" [langchain/cookbook/forward_looking_retrieval_augmented_generation.ipynb_33526_39333]. That text appears inside a model-generated response in the notebook output, so I wouldn't rely on it. The excerpts don't contain a reliable founding date or confirmed founder.",
+    "abstained": false,
+    "retrieved_ids": [
+      "langchainjs/docs/core_docs/docs/how_to/few_shot_examples.ipynb_0_7631",
+      "langchain/cookbook/forward_looking_retrieval_augmented_generation.ipynb_33526_39333",
+      "langchain/docs/docs/how_to/few_shot_examples.ipynb_0_7622",
+      "langchainjs/docs/core_docs/docs/introduction.mdx_0_4969",
+      "llama_index/docs/docs/examples/workflow/multi_step_query_engine.ipynb_14541_16449",
+      "langchain/docs/docs/introduction.mdx_0_5418"
+    ],
+    "urls": {
+      "langchainjs/docs/core_docs/docs/how_to/few_shot_examples.ipynb_0_7631": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/how_to/few_shot_examples.ipynb",
+      "langchain/cookbook/forward_looking_retrieval_augmented_generation.ipynb_33526_39333": "https://github.com/langchain-ai/langchain/blob/master/cookbook/forward_looking_retrieval_augmented_generation.ipynb",
+      "langchain/docs/docs/how_to/few_shot_examples.ipynb_0_7622": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/few_shot_examples.ipynb",
+      "langchainjs/docs/core_docs/docs/introduction.mdx_0_4969": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/introduction.mdx",
+      "llama_index/docs/docs/examples/workflow/multi_step_query_engine.ipynb_14541_16449": "https://github.com/run-llama/llama_index/blob/main/docs/docs/examples/workflow/multi_step_query_engine.ipynb",
+      "langchain/docs/docs/introduction.mdx_0_5418": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/introduction.mdx"
+    },
+    "cited_ids": [
+      "langchain/cookbook/forward_looking_retrieval_augmented_generation.ipynb_33526_39333"
+    ],
+    "retrieval_seconds": 0.02,
+    "generation_seconds": 4.35,
+    "input_tokens": 12551,
+    "output_tokens": 844
+  },
+  {
+    "question": "When will the next major version of LangChain be released?",
+    "answer": "INSUFFICIENT: The excerpts give no release date or timeline for LangChain 1.0.0; they only state that `langchain` and `@langchain/core` are pre-1.0 and that some deprecated chains are slated for removal in `langchain` 1.0.0 [langchain/docs/docs/versions/v0_3/index.mdx_0_2954].",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchainjs/docs/core_docs/docs/versions/release_policy.mdx_0_5227",
+      "langchain/docs/docs/versions/release_policy.mdx_0_6118",
+      "langchain/docs/docs/versions/v0_3/index.mdx_0_2954",
+      "langchainjs/docs/core_docs/docs/versions/v0_3/index.mdx_0_7496",
+      "langchain/docs/docs/versions/v0_2/index.mdx_0_4694",
+      "langchainjs/docs/core_docs/docs/versions/v0_2/index.mdx_0_4979"
+    ],
+    "urls": {
+      "langchainjs/docs/core_docs/docs/versions/release_policy.mdx_0_5227": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/versions/release_policy.mdx",
+      "langchain/docs/docs/versions/release_policy.mdx_0_6118": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/versions/release_policy.mdx",
+      "langchain/docs/docs/versions/v0_3/index.mdx_0_2954": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/versions/v0_3/index.mdx",
+      "langchainjs/docs/core_docs/docs/versions/v0_3/index.mdx_0_7496": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/versions/v0_3/index.mdx",
+      "langchain/docs/docs/versions/v0_2/index.mdx_0_4694": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/versions/v0_2/index.mdx",
+      "langchainjs/docs/core_docs/docs/versions/v0_2/index.mdx_0_4979": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/versions/v0_2/index.mdx"
+    },
+    "cited_ids": [
+      "langchain/docs/docs/versions/v0_3/index.mdx_0_2954"
+    ],
+    "retrieval_seconds": 0.02,
+    "generation_seconds": 1.82,
+    "input_tokens": 10691,
+    "output_tokens": 333
+  },
+  {
+    "question": "How many employees does the LangChain company have?",
+    "answer": "INSUFFICIENT: The excerpts only show example queries against the Chinook sample database, which report 8 employees, and contain no information about the LangChain company's headcount.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchainjs/examples/src/use_cases/sql/quickstart_execute_sql.ts_0_774",
+      "langchain/cookbook/sql_db_qa.mdx_0_5328",
+      "langchainjs/examples/src/use_cases/sql/quickstart_chain.ts_0_789",
+      "langchain/cookbook/sql_db_qa.mdx_27935_33044",
+      "langchainjs/examples/src/chains/sql_db_custom_prompt.ts_0_1561",
+      "langchainjs/examples/src/chains/sql_db_custom_prompt_legacy.ts_0_1561"
+    ],
+    "urls": {
+      "langchainjs/examples/src/use_cases/sql/quickstart_execute_sql.ts_0_774": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/use_cases/sql/quickstart_execute_sql.ts",
+      "langchain/cookbook/sql_db_qa.mdx_0_5328": "https://github.com/langchain-ai/langchain/blob/master/cookbook/sql_db_qa.mdx",
+      "langchainjs/examples/src/use_cases/sql/quickstart_chain.ts_0_789": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/use_cases/sql/quickstart_chain.ts",
+      "langchain/cookbook/sql_db_qa.mdx_27935_33044": "https://github.com/langchain-ai/langchain/blob/master/cookbook/sql_db_qa.mdx",
+      "langchainjs/examples/src/chains/sql_db_custom_prompt.ts_0_1561": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/chains/sql_db_custom_prompt.ts",
+      "langchainjs/examples/src/chains/sql_db_custom_prompt_legacy.ts_0_1561": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/chains/sql_db_custom_prompt_legacy.ts"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.02,
+    "generation_seconds": 1.03,
+    "input_tokens": 6540,
+    "output_tokens": 110
+  },
+  {
+    "question": "Is LangChain better than LlamaIndex for production use?",
+    "answer": "INSUFFICIENT: The excerpts describe LangChain's packages, features, and production-related design, but they contain no information about LlamaIndex, so a comparison cannot be made.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchainjs/libs/langchain-community/src/document_loaders/tests/example_data/notion/notion.md_0_1827",
+      "langchainjs/examples/src/document_loaders/example_data/notion.md_0_1827",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_31993_41024",
+      "langchain/libs/langchain/langchain/runnables/__init__.py_0_693",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_0_7924",
+      "langchain/docs/docs/versions/v0_2/overview.mdx_0_7944"
+    ],
+    "urls": {
+      "langchainjs/libs/langchain-community/src/document_loaders/tests/example_data/notion/notion.md_0_1827": "https://github.com/langchain-ai/langchainjs/blob/main/libs/langchain-community/src/document_loaders/tests/example_data/notion/notion.md",
+      "langchainjs/examples/src/document_loaders/example_data/notion.md_0_1827": "https://github.com/langchain-ai/langchainjs/blob/main/examples/src/document_loaders/example_data/notion.md",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_31993_41024": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/chatbots_retrieval.ipynb",
+      "langchain/libs/langchain/langchain/runnables/__init__.py_0_693": "https://github.com/langchain-ai/langchain/blob/master/libs/langchain/langchain/runnables/__init__.py",
+      "langchain/docs/docs/how_to/chatbots_retrieval.ipynb_0_7924": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/how_to/chatbots_retrieval.ipynb",
+      "langchain/docs/docs/versions/v0_2/overview.mdx_0_7944": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/versions/v0_2/overview.mdx"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.24,
+    "input_tokens": 8533,
+    "output_tokens": 164
+  },
+  {
+    "question": "How many GitHub stars does LangChain have?",
+    "answer": "INSUFFICIENT: The excerpts include a GitHub star chart badge and a star-history link, but none state the actual star count.",
+    "abstained": true,
+    "retrieved_ids": [
+      "langchain/docs/docs/additional_resources/dependents.mdx_42745_42952",
+      "langchain/README.md_0_8232",
+      "langchain/libs/langchain/README.md_0_5667",
+      "langchainjs/docs/core_docs/docs/community.mdx_0_5854",
+      "langchainjs/docs/core_docs/docs/people.mdx_0_1512",
+      "langchain/docs/docs/people.mdx_0_1513"
+    ],
+    "urls": {
+      "langchain/docs/docs/additional_resources/dependents.mdx_42745_42952": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/additional_resources/dependents.mdx",
+      "langchain/README.md_0_8232": "https://github.com/langchain-ai/langchain/blob/master/README.md",
+      "langchain/libs/langchain/README.md_0_5667": "https://github.com/langchain-ai/langchain/blob/master/libs/langchain/README.md",
+      "langchainjs/docs/core_docs/docs/community.mdx_0_5854": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/community.mdx",
+      "langchainjs/docs/core_docs/docs/people.mdx_0_1512": "https://github.com/langchain-ai/langchainjs/blob/main/docs/core_docs/docs/people.mdx",
+      "langchain/docs/docs/people.mdx_0_1513": "https://github.com/langchain-ai/langchain/blob/master/docs/docs/people.mdx"
+    },
+    "cited_ids": [],
+    "retrieval_seconds": 0.03,
+    "generation_seconds": 1.12,
+    "input_tokens": 7853,
+    "output_tokens": 144
+  }
+]

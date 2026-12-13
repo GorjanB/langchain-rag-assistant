@@ -1,0 +1,923 @@
+{
+  "bm25 (keywords)": {
+    "hit10": 0.64,
+    "recall10": 0.15894693879480895,
+    "recall50": 0.2933179306044418,
+    "per_query": [
+      {
+        "query_id": "76501723",
+        "n_relevant": 14,
+        "found_top10": 4,
+        "found_top50": 7
+      },
+      {
+        "query_id": "75952371",
+        "n_relevant": 13,
+        "found_top10": 2,
+        "found_top50": 7
+      },
+      {
+        "query_id": "75979420",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76111075",
+        "n_relevant": 15,
+        "found_top10": 5,
+        "found_top50": 6
+      },
+      {
+        "query_id": "76184540",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76185221",
+        "n_relevant": 7,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76240871",
+        "n_relevant": 12,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76244938",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76284412",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76407803",
+        "n_relevant": 18,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76421734",
+        "n_relevant": 20,
+        "found_top10": 1,
+        "found_top50": 6
+      },
+      {
+        "query_id": "76450328",
+        "n_relevant": 17,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76451997",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76456041",
+        "n_relevant": 16,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76525263",
+        "n_relevant": 3,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76546004",
+        "n_relevant": 17,
+        "found_top10": 3,
+        "found_top50": 10
+      },
+      {
+        "query_id": "76554411",
+        "n_relevant": 16,
+        "found_top10": 2,
+        "found_top50": 7
+      },
+      {
+        "query_id": "76633836",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76779817",
+        "n_relevant": 6,
+        "found_top10": 5,
+        "found_top50": 5
+      },
+      {
+        "query_id": "76800148",
+        "n_relevant": 9,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76906469",
+        "n_relevant": 8,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76941870",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76990736",
+        "n_relevant": 20,
+        "found_top10": 4,
+        "found_top50": 6
+      },
+      {
+        "query_id": "77011579",
+        "n_relevant": 15,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77018045",
+        "n_relevant": 9,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77089465",
+        "n_relevant": 3,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77124499",
+        "n_relevant": 10,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77178370",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 4
+      },
+      {
+        "query_id": "77352103",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77465301",
+        "n_relevant": 12,
+        "found_top10": 1,
+        "found_top50": 4
+      },
+      {
+        "query_id": "77507520",
+        "n_relevant": 3,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77544292",
+        "n_relevant": 35,
+        "found_top10": 4,
+        "found_top50": 15
+      },
+      {
+        "query_id": "77570745",
+        "n_relevant": 4,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77683730",
+        "n_relevant": 7,
+        "found_top10": 3,
+        "found_top50": 4
+      },
+      {
+        "query_id": "77715526",
+        "n_relevant": 6,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "77782167",
+        "n_relevant": 13,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "77844073",
+        "n_relevant": 8,
+        "found_top10": 1,
+        "found_top50": 3
+      },
+      {
+        "query_id": "78020395",
+        "n_relevant": 9,
+        "found_top10": 3,
+        "found_top50": 4
+      },
+      {
+        "query_id": "78102745",
+        "n_relevant": 6,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78145421",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78153954",
+        "n_relevant": 29,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "78155250",
+        "n_relevant": 12,
+        "found_top10": 2,
+        "found_top50": 5
+      },
+      {
+        "query_id": "78171598",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78216871",
+        "n_relevant": 11,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78366661",
+        "n_relevant": 17,
+        "found_top10": 4,
+        "found_top50": 6
+      },
+      {
+        "query_id": "78485621",
+        "n_relevant": 12,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78489329",
+        "n_relevant": 9,
+        "found_top10": 1,
+        "found_top50": 4
+      },
+      {
+        "query_id": "78503869",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78552532",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78574282",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      }
+    ]
+  },
+  "dense (meaning)": {
+    "hit10": 0.58,
+    "recall10": 0.12865430000470568,
+    "recall50": 0.27559057946786136,
+    "per_query": [
+      {
+        "query_id": "76501723",
+        "n_relevant": 14,
+        "found_top10": 5,
+        "found_top50": 7
+      },
+      {
+        "query_id": "75952371",
+        "n_relevant": 13,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "75979420",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76111075",
+        "n_relevant": 15,
+        "found_top10": 2,
+        "found_top50": 4
+      },
+      {
+        "query_id": "76184540",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76185221",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76240871",
+        "n_relevant": 12,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76244938",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76284412",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76407803",
+        "n_relevant": 18,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76421734",
+        "n_relevant": 20,
+        "found_top10": 4,
+        "found_top50": 5
+      },
+      {
+        "query_id": "76450328",
+        "n_relevant": 17,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76451997",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76456041",
+        "n_relevant": 16,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76525263",
+        "n_relevant": 3,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76546004",
+        "n_relevant": 17,
+        "found_top10": 5,
+        "found_top50": 8
+      },
+      {
+        "query_id": "76554411",
+        "n_relevant": 16,
+        "found_top10": 1,
+        "found_top50": 4
+      },
+      {
+        "query_id": "76633836",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 4
+      },
+      {
+        "query_id": "76779817",
+        "n_relevant": 6,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76800148",
+        "n_relevant": 9,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76906469",
+        "n_relevant": 8,
+        "found_top10": 1,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76941870",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76990736",
+        "n_relevant": 20,
+        "found_top10": 4,
+        "found_top50": 8
+      },
+      {
+        "query_id": "77011579",
+        "n_relevant": 15,
+        "found_top10": 4,
+        "found_top50": 5
+      },
+      {
+        "query_id": "77018045",
+        "n_relevant": 9,
+        "found_top10": 1,
+        "found_top50": 5
+      },
+      {
+        "query_id": "77089465",
+        "n_relevant": 3,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77124499",
+        "n_relevant": 10,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "77178370",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "77352103",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77465301",
+        "n_relevant": 12,
+        "found_top10": 1,
+        "found_top50": 6
+      },
+      {
+        "query_id": "77507520",
+        "n_relevant": 3,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77544292",
+        "n_relevant": 35,
+        "found_top10": 6,
+        "found_top50": 11
+      },
+      {
+        "query_id": "77570745",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "77683730",
+        "n_relevant": 7,
+        "found_top10": 1,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77715526",
+        "n_relevant": 6,
+        "found_top10": 0,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77782167",
+        "n_relevant": 13,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77844073",
+        "n_relevant": 8,
+        "found_top10": 1,
+        "found_top50": 5
+      },
+      {
+        "query_id": "78020395",
+        "n_relevant": 9,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78102745",
+        "n_relevant": 6,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78145421",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78153954",
+        "n_relevant": 29,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78155250",
+        "n_relevant": 12,
+        "found_top10": 0,
+        "found_top50": 3
+      },
+      {
+        "query_id": "78171598",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "78216871",
+        "n_relevant": 11,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78366661",
+        "n_relevant": 17,
+        "found_top10": 5,
+        "found_top50": 10
+      },
+      {
+        "query_id": "78485621",
+        "n_relevant": 12,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78489329",
+        "n_relevant": 9,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "78503869",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78552532",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78574282",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      }
+    ]
+  },
+  "hybrid (both)": {
+    "hit10": 0.68,
+    "recall10": 0.1898204671708729,
+    "recall50": 0.3615275397354505,
+    "per_query": [
+      {
+        "query_id": "76501723",
+        "n_relevant": 14,
+        "found_top10": 5,
+        "found_top50": 8
+      },
+      {
+        "query_id": "75952371",
+        "n_relevant": 13,
+        "found_top10": 3,
+        "found_top50": 6
+      },
+      {
+        "query_id": "75979420",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76111075",
+        "n_relevant": 15,
+        "found_top10": 4,
+        "found_top50": 7
+      },
+      {
+        "query_id": "76184540",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76185221",
+        "n_relevant": 7,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76240871",
+        "n_relevant": 12,
+        "found_top10": 3,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76244938",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76284412",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76407803",
+        "n_relevant": 18,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76421734",
+        "n_relevant": 20,
+        "found_top10": 3,
+        "found_top50": 6
+      },
+      {
+        "query_id": "76450328",
+        "n_relevant": 17,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76451997",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76456041",
+        "n_relevant": 16,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76525263",
+        "n_relevant": 3,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76546004",
+        "n_relevant": 17,
+        "found_top10": 5,
+        "found_top50": 14
+      },
+      {
+        "query_id": "76554411",
+        "n_relevant": 16,
+        "found_top10": 3,
+        "found_top50": 8
+      },
+      {
+        "query_id": "76633836",
+        "n_relevant": 5,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "76779817",
+        "n_relevant": 6,
+        "found_top10": 3,
+        "found_top50": 5
+      },
+      {
+        "query_id": "76800148",
+        "n_relevant": 9,
+        "found_top10": 1,
+        "found_top50": 1
+      },
+      {
+        "query_id": "76906469",
+        "n_relevant": 8,
+        "found_top10": 3,
+        "found_top50": 3
+      },
+      {
+        "query_id": "76941870",
+        "n_relevant": 5,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "76990736",
+        "n_relevant": 20,
+        "found_top10": 6,
+        "found_top50": 9
+      },
+      {
+        "query_id": "77011579",
+        "n_relevant": 15,
+        "found_top10": 2,
+        "found_top50": 5
+      },
+      {
+        "query_id": "77018045",
+        "n_relevant": 9,
+        "found_top10": 2,
+        "found_top50": 6
+      },
+      {
+        "query_id": "77089465",
+        "n_relevant": 3,
+        "found_top10": 2,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77124499",
+        "n_relevant": 10,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77178370",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77352103",
+        "n_relevant": 4,
+        "found_top10": 1,
+        "found_top50": 4
+      },
+      {
+        "query_id": "77465301",
+        "n_relevant": 12,
+        "found_top10": 2,
+        "found_top50": 5
+      },
+      {
+        "query_id": "77507520",
+        "n_relevant": 3,
+        "found_top10": 3,
+        "found_top50": 3
+      },
+      {
+        "query_id": "77544292",
+        "n_relevant": 35,
+        "found_top10": 5,
+        "found_top50": 12
+      },
+      {
+        "query_id": "77570745",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "77683730",
+        "n_relevant": 7,
+        "found_top10": 2,
+        "found_top50": 4
+      },
+      {
+        "query_id": "77715526",
+        "n_relevant": 6,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "77782167",
+        "n_relevant": 13,
+        "found_top10": 0,
+        "found_top50": 1
+      },
+      {
+        "query_id": "77844073",
+        "n_relevant": 8,
+        "found_top10": 2,
+        "found_top50": 5
+      },
+      {
+        "query_id": "78020395",
+        "n_relevant": 9,
+        "found_top10": 2,
+        "found_top50": 4
+      },
+      {
+        "query_id": "78102745",
+        "n_relevant": 6,
+        "found_top10": 0,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78145421",
+        "n_relevant": 7,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78153954",
+        "n_relevant": 29,
+        "found_top10": 1,
+        "found_top50": 5
+      },
+      {
+        "query_id": "78155250",
+        "n_relevant": 12,
+        "found_top10": 3,
+        "found_top50": 5
+      },
+      {
+        "query_id": "78171598",
+        "n_relevant": 15,
+        "found_top10": 0,
+        "found_top50": 0
+      },
+      {
+        "query_id": "78216871",
+        "n_relevant": 11,
+        "found_top10": 1,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78366661",
+        "n_relevant": 17,
+        "found_top10": 5,
+        "found_top50": 11
+      },
+      {
+        "query_id": "78485621",
+        "n_relevant": 12,
+        "found_top10": 1,
+        "found_top50": 1
+      },
+      {
+        "query_id": "78489329",
+        "n_relevant": 9,
+        "found_top10": 3,
+        "found_top50": 4
+      },
+      {
+        "query_id": "78503869",
+        "n_relevant": 5,
+        "found_top10": 1,
+        "found_top50": 3
+      },
+      {
+        "query_id": "78552532",
+        "n_relevant": 4,
+        "found_top10": 2,
+        "found_top50": 2
+      },
+      {
+        "query_id": "78574282",
+        "n_relevant": 4,
+        "found_top10": 0,
+        "found_top50": 0
+      }
+    ]
+  }
+}

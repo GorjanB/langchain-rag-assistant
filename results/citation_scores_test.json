@@ -1,0 +1,2150 @@
+{
+  "75864073": [
+    {
+      "claim": "The error means the unstructured package is not installed; the loader checks for it at initialization and raises this error if missing",
+      "cited_id": "langchain/libs/community/langchain_community/document_loaders/unstructured.py_0_9168",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs recommend installing via pip install unstructured and pip install langchain-community for the local setup",
+      "cited_id": "langchain/docs/docs/integrations/providers/unstructured.mdx_0_8234",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The PDF loader docs use pip install -qU langchain-community unstructured",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/unstructured_pdfloader.ipynb_0_3273",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs list system dependencies for PDFs: libmagic-dev, poppler-utils, tesseract-ocr, and qpdf",
+      "cited_id": "langchain/docs/docs/integrations/providers/unstructured.mdx_0_8234",
+      "verdict": "supported"
+    }
+  ],
+  "76080831": [
+    {
+      "claim": "The Chroma similarity_search_with_score docstring says it returns distance in float for each; lower score represents more similarity.",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_22343_31938",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The community Chroma class uses the same convention: cosine distance in float for each. Lower score represents more similarity.",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_9474_18197",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The distance metric comes from the collection's hnsw:space metadata; available metrics are cosine, l2, ip; default is euclidean (l2).",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_22343_31938",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The relevance score function is chosen to match the metric, and 'the most similar documents will have the lowest relevance score.'",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_22343_31938",
+      "verdict": "supported"
+    }
+  ],
+  "76170406": [
+    {
+      "claim": "The agent's system prompt says: 'If tools require follow up questions, make sure to ask the user for clarification. Make sure to include any available options that need to be clarified in the follow up questions'",
+      "cited_id": "langchain/docs/docs/how_to/graph_semantic.ipynb_6322_13206",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prompt includes a MessagesPlaceholder for chat_history, and _format_chat_history turns prior (human, AI) pairs into messages that are passed back to the model",
+      "cited_id": "langchain/docs/docs/how_to/graph_semantic.ipynb_6322_13206",
+      "verdict": "supported"
+    }
+  ],
+  "76265631": [
+    {
+      "claim": "You can add documents with explicit IDs using vector_store.add_documents(documents=documents, ids=ids)",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chroma.from_documents(...) also accepts an ids argument, as used in a test",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_chroma.py_6632_14167",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To change an existing document, the excerpts show update_document(document_id=..., document=...)",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_chroma.py_6632_14167",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Deleting is shown with vector_store.delete(ids=[...])",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    }
+  ],
+  "76292501": [
+    {
+      "claim": "from_existing_index takes index_name, embedding, text_key, namespace, and pool_threads, and returns a store built from the existing Pinecone index; it does not add texts",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_16405_23123",
+      "verdict": "supported"
+    },
+    {
+      "claim": "from_existing_index gets the index through get_pinecone_index, which raises an error if the index name isn't found in the project",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_16405_23123",
+      "verdict": "supported"
+    },
+    {
+      "claim": "from_texts in the same file embeds and adds documents, so calling it again would re-upsert them",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_16405_23123",
+      "verdict": "supported"
+    }
+  ],
+  "76341201": [
+    {
+      "claim": "Setting `export HNSWLIB_NO_NATIVE=1` is suggested when the build fails with a `-march=native` clang error",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs cover the `Failed to build hnswlib` error and suggest the same environment variable and, on Mac, updating Xcode dev tools",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Docker-specific note says the image may have been built on a machine with a different CPU architecture than the one it runs on, and recommends rebuilding the image on the target machine",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    }
+  ],
+  "76379440": [
+    {
+      "claim": "The LangChain Chroma integration tests read embeddings from the underlying Chroma collection via docsearch._collection.peek()[\"embeddings\"]",
+      "cited_id": "langchain/libs/partners/chroma/tests/integration_tests/test_vectorstores.py_7267_15685",
+      "verdict": "supported"
+    },
+    {
+      "claim": "They look up the position of a document using peek()[\"ids\"].index(document_id)",
+      "cited_id": "langchain/libs/partners/chroma/tests/integration_tests/test_vectorstores.py_7267_15685",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The wrapper stores the collection as self._collection when it is initialized",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    }
+  ],
+  "76388280": [
+    {
+      "claim": "Map-reduce: text is broken into sub-documents, each mapped to an individual summary with an LLM, then reduced into a single global summary",
+      "cited_id": "langchain/docs/docs/how_to/summarize_map_reduce.ipynb_0_7085",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The map step is typically parallelized over the input documents",
+      "cited_id": "langchain/docs/docs/how_to/summarize_map_reduce.ipynb_0_7085",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The map-reduce example splits a loaded blog post with CharacterTextSplitter using chunk_size=1000 and chunk_overlap=0",
+      "cited_id": "langchain/docs/docs/how_to/summarize_map_reduce.ipynb_0_7085",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Iterative refinement: split text into smaller documents, summarize the first, refine with each following document in sequence",
+      "cited_id": "langchain/docs/docs/how_to/summarize_refine.ipynb_0_7192",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Iterative refinement is not parallelized and suits text where later parts depend on earlier context",
+      "cited_id": "langchain/docs/docs/how_to/summarize_refine.ipynb_0_7192",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Data-augmented generation: chains that first interact with an external data source to fetch data for the generation step, with summarization of long texts and QA over specific data sources as examples",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/docusaurus.ipynb_14040_21174",
+      "verdict": "supported"
+    }
+  ],
+  "76404464": [
+    {
+      "claim": "HNSWLib is an in-memory vector store that can be saved to a file",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/hnswlib.ipynb_0_6756",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HNSWLib runs locally, so no credentials are needed",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/hnswlib.ipynb_0_6756",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Docs list HNSWLib as self-hosted with no cloud offering",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/retrievers/self_query/hnswlib.ipynb_0_6903",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Docs describe in-memory stores as ephemeral, storing embeddings in memory with exact, linear search",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/memory.ipynb_0_7054",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HNSWLib docs say deletion and ids for individual documents are not currently supported",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/hnswlib.ipynb_0_6756",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The examples use OpenAI embeddings, which require an OpenAI API key",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/hnswlib.ipynb_0_6756",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangSmith tracing is optional and enabled only if you set its API key and environment variables",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/hnswlib.ipynb_0_6756",
+      "verdict": "supported"
+    }
+  ],
+  "76421921": [
+    {
+      "claim": "The default agent_type for create_sql_agent is \"zero-shot-react-description\"",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The issue's code doesn't set agent_type",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "\"tool-calling\" is recommended over legacy \"openai-tools\" and \"openai-functions\" types",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The llm must support tool calling for the tool-calling agent type",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docstring example passes agent_type=\"tool-calling\" with a ChatOpenAI model",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The issue's error comes from the MRKL output parser, used during the agent's plan step (per traceback)",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "unsupported"
+    }
+  ],
+  "76422571": [
+    {
+      "claim": "The template shows text_splitter.split_documents(data) followed by PineconeVectorStore.from_documents(documents=all_splits, ...) with an index_name",
+      "cited_id": "langchain/templates/rag-pinecone-multi-query/rag_pinecone_multi_query/chain.py_0_2201",
+      "verdict": "supported"
+    },
+    {
+      "claim": "from_texts accepts a metadatas argument with one entry per text, as in metadatas = [{\"page\": i} ...]",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_pinecone.py_0_8398",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Documents also carry a metadata field",
+      "cited_id": "langchainjs/examples/src/retrievers/pinecone_self_query.ts_0_4805",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The template builds a retriever from the existing index with vectorstore.as_retriever() and passes it into the chain",
+      "cited_id": "langchain/templates/rag-pinecone-multi-query/rag_pinecone_multi_query/chain.py_0_2201",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The template's ingest code is commented with 'you may need to run this the first time,' and querying uses from_existing_index",
+      "cited_id": "langchain/templates/rag-pinecone-multi-query/rag_pinecone_multi_query/chain.py_0_2201",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tests show the same index name holding different namespaces, with namespace passed to searches",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_pinecone.py_0_8398",
+      "verdict": "supported"
+    }
+  ],
+  "76473726": [
+    {
+      "claim": "The Pinecone store docs show asRetriever accepting a config object with k, e.g. vectorStore.asRetriever({ searchType: \"mmr\", k: 1 })",
+      "cited_id": "langchainjs/libs/langchain-pinecone/src/vectorstores.ts_0_5447",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The user's code calls asRetriever() with no arguments, so it uses the default number of results",
+      "cited_id": "langchainjs/libs/langchain-pinecone/src/vectorstores.ts_0_5447",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The k value in asRetriever config is the retriever's result count",
+      "cited_id": "langchainjs/libs/langchain-pinecone/src/vectorstores.ts_0_5447",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The k option in the excerpts belongs to the deprecated ChatVectorDBQAChain, which passes k to similaritySearch",
+      "cited_id": "langchainjs/langchain/src/chains/chat_vector_db_chain.ts_0_6435",
+      "verdict": "supported"
+    },
+    {
+      "claim": "similaritySearch takes k as its second argument",
+      "cited_id": "langchainjs/examples/src/indexes/vector_stores/pinecone/query_docs.ts_0_1401",
+      "verdict": "supported"
+    }
+  ],
+  "76482024": [
+    {
+      "claim": "The simplest way to show sources is for the chain to return the Documents retrieved in each generation",
+      "cited_id": "langchain/docs/docs/how_to/qa_sources.ipynb_0_6680",
+      "verdict": "supported"
+    },
+    {
+      "claim": "create_retrieval_chain returns sources by default",
+      "cited_id": "langchain/docs/docs/how_to/qa_sources.ipynb_0_6680",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With RetrievalQAWithSourcesChain.from_chain_type, setting return_source_documents=True makes retrieved documents available as result['source_documents']",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/yellowbrick.ipynb_14176_19776",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each document's source is read from doc.metadata['source']",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/yellowbrick.ipynb_14176_19776",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A RetrievalQAWithSourcesChain result contains question, answer, and sources keys",
+      "cited_id": "langchain/libs/community/tests/integration_tests/chains/test_retrieval_qa_with_sources.py_0_1711",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Yellowbrick example uses a system prompt asking the model to cite sources in the format \"SOURCES: source1 source2\"",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/yellowbrick.ipynb_14176_19776",
+      "verdict": "supported"
+    }
+  ],
+  "76482987": [
+    {
+      "claim": "The default include for get is [\"metadatas\", \"documents\"], so embeddings are excluded by default",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/reference/py-collection.md_0_6676",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chroma's guide says embeddings are excluded by default for performance, and an include list can be passed to choose returned fields",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/guides/index.md_15395_22747",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chroma notebook uses collection.get(include=[\"embeddings\",\"metadatas\",\"documents\"]) and returns embeddings alongside ids, metadatas, documents",
+      "cited_id": "chroma/examples/basic_functionality/local_persistence.ipynb_0_5353",
+      "verdict": "supported"
+    },
+    {
+      "claim": "query accepts the same include parameter (can contain embeddings, metadatas, documents, distances)",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/reference/py-collection.md_0_6676",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chroma class excerpt shows its constructor and examples but not how it calls get()",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    }
+  ],
+  "76551067": [
+    {
+      "claim": "The excerpts show Document(page_content=\"This is a joke\", metadata={\"page\": \"1\"}), i.e., Document constructed with page_content and optional metadata",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/base.py_10806_16031",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Metadata can be omitted: Document(page_content=\"Jesse loves red but not yellow\")",
+      "cited_id": "langchain/libs/langchain/langchain/chains/combine_documents/stuff.py_0_4025",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In create_stuff_documents_chain, the input is a dictionary whose \"context\" key maps to a List[Document]",
+      "cited_id": "langchain/libs/langchain/langchain/chains/combine_documents/stuff.py_0_4025",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The legacy StuffDocumentsChain formats each document in the list it receives",
+      "cited_id": "langchain/libs/langchain/langchain/chains/combine_documents/stuff.py_4028_11554",
+      "verdict": "supported"
+    },
+    {
+      "claim": "StuffDocumentsChain is deprecated in favor of create_stuff_documents_chain",
+      "cited_id": "langchain/libs/langchain/langchain/chains/combine_documents/stuff.py_4028_11554",
+      "verdict": "supported"
+    }
+  ],
+  "76603417": [
+    {
+      "claim": "createDocuments accepts an optional metadatas array, one entry per input text, and the splitter merges each entry into the metadata of the resulting chunks",
+      "cited_id": "langchainjs/libs/langchain-textsplitters/src/text_splitter.ts_0_8341",
+      "verdict": "supported"
+    },
+    {
+      "claim": "splitDocuments takes the metadata from each input document",
+      "cited_id": "langchainjs/libs/langchain-textsplitters/src/text_splitter.ts_0_8341",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Custom fields are preserved because each chunk's metadata is built by spreading existing metadata and then adding loc",
+      "cited_id": "langchainjs/libs/langchain-textsplitters/src/text_splitter.ts_0_8341",
+      "verdict": "supported"
+    }
+  ],
+  "76633711": [
+    {
+      "claim": "chunk_size is a maximum, with size determined by the length_function",
+      "cited_id": "langchain/docs/docs/how_to/recursive_text_splitter.ipynb_0_6092",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Default separators are [\"\\n\\n\", \"\\n\", \" \", \"\"] and are tried in order until chunks are small enough",
+      "cited_id": "langchain/docs/docs/how_to/recursive_text_splitter.ipynb_0_6092",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Small pieces are merged back together; in the chunkSize: 10 test the output includes \"How? Are?\" (9 chars) and \"Okay then\", so adjacent pieces combine when they fit",
+      "cited_id": "langchainjs/libs/langchain-textsplitters/src/tests/text_splitter.test.ts_5001_12171",
+      "verdict": "supported"
+    }
+  ],
+  "76645870": [
+    {
+      "claim": "Legacy package's __all__ includes GPTVectorStoreIndex, ServiceContext, PromptHelper, and LLMPredictor",
+      "cited_id": "llama_index/llama-index-legacy/llama_index/legacy/__init__.py_0_4474",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Legacy package's __all__ does not include GPTSimpleVectorIndex",
+      "cited_id": "llama_index/llama-index-legacy/llama_index/legacy/__init__.py_0_4474",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Core package's __all__ omits GPTSimpleVectorIndex",
+      "cited_id": "llama_index/llama-index-core/llama_index/core/__init__.py_0_4024",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Core exports VectorStoreIndex, SimpleDirectoryReader, PromptHelper, ServiceContext, and Settings",
+      "cited_id": "llama_index/llama-index-core/llama_index/core/__init__.py_0_4024",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Core version is 0.11.17",
+      "cited_id": "llama_index/llama-index-core/llama_index/core/__init__.py_0_4024",
+      "verdict": "supported"
+    },
+    {
+      "claim": "README's current pattern is `from llama_index.core import VectorStoreIndex, SimpleDirectoryReader`",
+      "cited_id": "llama_index/README.md_3443_10101",
+      "verdict": "supported"
+    }
+  ],
+  "76716798": [
+    {
+      "claim": "handleLLMNewToken fires when an LLM or chat model emits a new token",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_38608_47732",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Request callbacks are passed in the options object (second argument to invoke), with example chain.invoke({product, signal}, {callbacks: [{handleLLMNewToken}]})",
+      "cited_id": "langchainjs/examples/src/chains/llm_chain_cancellation.ts_0_997",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Request callbacks are inherited by child objects of the chain",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_38608_47732",
+      "verdict": "supported"
+    },
+    {
+      "claim": "You can set streaming: true and callbacks on the model constructor",
+      "cited_id": "langchainjs/examples/src/chains/conversational_qa_streaming_legacy.ts_0_1880",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Constructor callbacks apply only to that model, not to the chain as a whole",
+      "cited_id": "langchainjs/examples/src/chains/conversational_qa_streaming_legacy.ts_0_1880",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "Constructor callbacks apply only to that model, not to the chain as a whole",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_38608_47732",
+      "verdict": "supported"
+    }
+  ],
+  "76738106": [
+    {
+      "claim": "QdrantVectorStore.from_existing_collection constructs an instance from an existing collection without adding any data",
+      "cited_id": "langchain/libs/partners/qdrant/langchain_qdrant/qdrant.py_8774_15807",
+      "verdict": "supported"
+    },
+    {
+      "claim": "It takes the collection name plus connection arguments such as url, api_key, prefix, and passes them to a QdrantClient",
+      "cited_id": "langchain/libs/partners/qdrant/langchain_qdrant/qdrant.py_8774_15807",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The embedding argument is optional in the signature",
+      "cited_id": "langchain/libs/partners/qdrant/langchain_qdrant/qdrant.py_8774_15807",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notebook shows direct construction: create a QdrantClient, then pass it to QdrantVectorStore(client=..., collection_name=..., embedding=...)",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/qdrant.ipynb_0_6956",
+      "verdict": "supported"
+    }
+  ],
+  "76769872": [
+    {
+      "claim": "In Python, Chroma.from_documents(documents=all_splits, embedding=OpenAIEmbeddings()) passes the embedding model when the store is created",
+      "cited_id": "langchain/docs/docs/tutorials/rag.ipynb_14698_22145",
+      "verdict": "supported"
+    },
+    {
+      "claim": "InMemoryVectorStore.from_texts([text], embedding=embeddings) passes embeddings at store creation",
+      "cited_id": "langchain/docs/docs/integrations/text_embedding/openai.ipynb_0_6941",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In JavaScript, the embeddings object is the first argument to the Chroma constructor: new Chroma(embeddings, { collectionName, url })",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/chroma.ipynb_0_6875",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The vector store calls the embeddings object's embed_documents(...) and embed_query(...) methods under the hood",
+      "cited_id": "langchain/docs/docs/integrations/text_embedding/openai.ipynb_0_6941",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Those methods (embed documents / embed query) come from the base Embeddings class",
+      "cited_id": "langchain/docs/docs/concepts.mdx_33170_41902",
+      "verdict": "partial"
+    }
+  ],
+  "76813867": [
+    {
+      "claim": "The docstring describes three steps: build a standalone question, retrieve documents, pass retrieved documents to an LLM to generate the final response",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversational_retrieval/base.py_9181_18661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the unit tests, when the retriever returns no documents, the answer is the fixed message (response_if_no_docs_found) rather than the LLM's output",
+      "cited_id": "langchain/libs/langchain/tests/unit_tests/chains/test_conversation_retrieval.py_0_3623",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Setting return_source_documents=True makes the result include a source_documents key, which the notebook reads to count and inspect the chunks used",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/sap_hanavector.ipynb_13724_20867",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ConversationalRetrievalChain is deprecated since 0.1.17, with create_history_aware_retriever plus create_retrieval_chain as the recommended replacement",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversational_retrieval/base.py_9181_18661",
+      "verdict": "supported"
+    }
+  ],
+  "76864606": [
+    {
+      "claim": "ConversationalRetrievalChain is exported from langchain.chains (appears in expected chains.__all__ list)",
+      "cited_id": "langchain/libs/langchain/tests/unit_tests/chains/test_imports.py_0_1840",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ConversationalRetrievalChain class definition is in langchain/chains/conversational_retrieval/base.py",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversational_retrieval/base.py_9181_18661",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Tests import ConversationalRetrievalChain from the conversational_retrieval.base module path",
+      "cited_id": "langchain/libs/langchain/tests/unit_tests/chains/test_conversation_retrieval.py_0_3623",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ConversationBufferMemory is not in the langchain.chains export list",
+      "cited_id": "langchain/libs/langchain/tests/unit_tests/chains/test_imports.py_0_1840",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Migration docs import ConversationBufferMemory from langchain.memory",
+      "cited_id": "langchain/docs/docs/versions/migrating_memory/conversation_buffer_memory.ipynb_0_7302",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ConversationalRetrievalChain is deprecated since 0.1.17 and slated for removal in 1.0",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversational_retrieval/base.py_9181_18661",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Recommended replacement is create_history_aware_retriever with create_retrieval_chain",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversational_retrieval/base.py_9181_18661",
+      "verdict": "supported"
+    }
+  ],
+  "76874633": [
+    {
+      "claim": "LangChain provides an optional caching layer for LLMs, which can reduce API calls and speed up an application",
+      "cited_id": "langchain/docs/docs/how_to/llm_caching.ipynb_0_5412",
+      "verdict": "supported"
+    },
+    {
+      "claim": "You enable caching with set_llm_cache(InMemoryCache())",
+      "cited_id": "langchain/docs/docs/how_to/llm_caching.ipynb_0_5412",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the example, the first llm.invoke(\"Tell me a joke\") took about 1.11 s and the repeated call took about 270 \u00b5s",
+      "cited_id": "langchain/docs/docs/how_to/llm_caching.ipynb_0_5412",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A persistent option is SQLiteCache(database_path=\".langchain.db\"), also passed to set_llm_cache",
+      "cited_id": "langchain/docs/docs/how_to/llm_caching.ipynb_0_5412",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Redis option is RedisCache(redis_url=...), passed to set_llm_cache",
+      "cited_id": "langchain/docs/docs/integrations/caches/redis_llm_caching.ipynb_0_7202",
+      "verdict": "supported"
+    }
+  ],
+  "76880224": [
+    {
+      "claim": "The traceback shows ModuleNotFoundError: No module named 'docarray' in the streamlit conda environment",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/base.py_0_6958",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "Install docarray by running `pip install docarray` with the same interpreter that runs the script",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/base.py_0_6958",
+      "verdict": "supported"
+    },
+    {
+      "claim": "DocArrayInMemorySearch requires docarray >=0.32.0",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/in_memory.py_0_2296",
+      "verdict": "supported"
+    },
+    {
+      "claim": "DocArrayInMemorySearch requires docarray >=0.32.0",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/base.py_0_6958",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpted base.py tells you to run `pip install docarray`",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/base.py_0_6958",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docarray provider page lists `pip install docarray` as the setup step",
+      "cited_id": "langchain/docs/docs/integrations/providers/docarray.mdx_0_1011",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The version check is in the same try block as the import, and except ImportError replaces its error with the generic 'Could not import' message",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/docarray/base.py_0_6958",
+      "verdict": "supported"
+    }
+  ],
+  "76920387": [
+    {
+      "claim": "The TypeScript example builds a ChatPromptTemplate.fromMessages prompt with a system message first, then MessagesPlaceholder('history'), then a '{input}' human message, passed to ConversationChain with BufferMemory({returnMessages: true, memoryKey: 'history'})",
+      "cited_id": "langchainjs/examples/src/chat/memory.ts_0_917",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To pass your own initial context, replace the example's system text and keep the MessagesPlaceholder key matching the memory's memoryKey so history is inserted",
+      "cited_id": "langchainjs/examples/src/chat/memory.ts_0_917",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The default in the TypeScript ConversationChain is built as a PromptTemplate with {history} and {input} variables rather than a system message",
+      "cited_id": "langchainjs/langchain/src/chains/conversation.ts_0_1584",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The default in the TypeScript ConversationChain is built as a PromptTemplate with {history} and {input} variables rather than a system message",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversation/prompt.py_0_913",
+      "verdict": "unsupported"
+    }
+  ],
+  "76997109": [
+    {
+      "claim": "The LLaMA2 cookbook uses ChatOllama(model=\"llama2:13b-chat\") as the LLM for text-to-SQL",
+      "cited_id": "langchain/cookbook/LLaMA2_sql_chat.ipynb_0_6224",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cookbook's chain is RunnablePassthrough.assign(schema=get_schema) | prompt | llm.bind(stop=[\"\\nSQLResult:\"]) | StrOutputParser(), where get_schema returns db.get_table_info()",
+      "cited_id": "langchain/cookbook/LLaMA2_sql_chat.ipynb_0_6224",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The sql-pgvector template connects with a postgresql+psycopg2://user:password@host:port/db URI via SQLDatabase.from_uri",
+      "cited_id": "langchain/templates/sql-pgvector/sql_pgvector/chain.py_0_3333",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SQLDatabaseToolkit(db=db, llm=llm) takes any BaseLanguageModel as its llm argument",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/toolkit.py_0_4651",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The SAP HANA example uses an OpenAI model only, with no create_sql_agent example using a non-OpenAI model",
+      "cited_id": "langchainjs/examples/src/agents/sql_sap_hana.ts_0_3010",
+      "verdict": "supported"
+    }
+  ],
+  "77004853": [
+    {
+      "claim": "Install the latest Python 3.10, since lower Python versions are sometimes bundled with older SQLite",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On Linux, install pysqlite3-binary and override the default sqlite3 library, or compile SQLite and replace the library in your Python installation",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "On Windows, replace the SQLite DLL in the Python installation's DLLs folder; find the path with os.path.dirname(sys.executable)",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In Debian-based Docker containers, use bookworm or higher because older Debian versions ship an outdated SQLite",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The LangChain Intel cookbook shows the override pattern: import pysqlite3, then set sys.modules[\"sqlite3\"] = sys.modules.pop(\"pysqlite3\") before importing Chroma",
+      "cited_id": "langchain/cookbook/rag-locally-on-intel-cpu.ipynb_0_5966",
+      "verdict": "supported"
+    }
+  ],
+  "77057028": [
+    {
+      "claim": "In the community VertexAI class, tuned_model_name is 'The name of a tuned model. If provided, model_name is ignored.'",
+      "cited_id": "langchain/libs/community/langchain_community/llms/vertexai.py_7155_13950",
+      "verdict": "supported"
+    },
+    {
+      "claim": "When tuned_model_name is set, validate_environment loads the model with get_tuned_model(tuned_model_name)",
+      "cited_id": "langchain/libs/community/langchain_community/llms/vertexai.py_7155_13950",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Otherwise it calls from_pretrained(model_name), which is the path the user's model_name=projects/... call takes",
+      "cited_id": "langchain/libs/community/langchain_community/llms/vertexai.py_7155_13950",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The VertexAI class in langchain_community is deprecated, with langchain_google_vertexai.VertexAI as the alternative import",
+      "cited_id": "langchain/libs/community/langchain_community/llms/vertexai.py_7155_13950",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangChain.js connection tests accept a customModelURL pointing to an endpoint and build the :predict and :serverStreamingPredict URLs from it",
+      "cited_id": "langchainjs/libs/langchain-community/src/utils/tests/googlevertexai-connection.test.ts_0_2500",
+      "verdict": "supported"
+    }
+  ],
+  "77126773": [
+    {
+      "claim": "A metadata filter on similarity_search (filter={\"metadata\": {\"page\": \"1\"}}) returns only documents whose metadata matches the filter",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_deeplake.py_0_7576",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The underlying dataset is accessible via vectorstore.dataset (test excerpt)",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_deeplake.py_0_7576",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The underlying dataset has tensors embedding, id, metadata, text",
+      "cited_id": "langchain/libs/community/tests/integration_tests/vectorstores/test_deeplake.py_0_7576",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "The underlying dataset has tensors embedding, id, metadata, text",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/activeloop_deeplake.ipynb_0_7469",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The underlying dataset is accessible (vectorstore.dataset)",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/activeloop_deeplake.ipynb_0_7469",
+      "verdict": "partial"
+    }
+  ],
+  "77164318": [
+    {
+      "claim": "ChatPromptTemplate accepts a 2-tuple of (message type, template), e.g. (\"human\", \"{user_input}\"), among other formats",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_27425_36259",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Since version 0.2.24, Message-like formats can be passed directly to ChatPromptTemplate()",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_27425_36259",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same (\"system\", ...)/(\"human\", ...) pattern with from_messages is used in the LangChain.js quickstart example",
+      "cited_id": "langchainjs/examples/src/prompts/quickstart/test.ts_0_536",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Python from_messages example with tuples appears in the MessagesPlaceholder docstring",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_0_8398",
+      "verdict": "supported"
+    },
+    {
+      "claim": "format_messages(**kwargs) is the method that returns the formatted messages",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_0_8398",
+      "verdict": "supported"
+    }
+  ],
+  "77231728": [
+    {
+      "claim": "JS GoogleCloudStorageDocstore downloads a file's bytes and converts them with dataBuffer.toString()",
+      "cited_id": "langchainjs/libs/langchain-community/src/stores/doc/gcs.ts_0_2991",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Python GCSFileLoader downloads the blob to a temporary file and passes that path to a loader; defaults to UnstructuredFileLoader; can supply loader such as PyPDFLoader via loader_func",
+      "cited_id": "langchain/libs/community/langchain_community/document_loaders/gcs_file.py_0_3314",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Python GCSFileLoader downloads the blob to a temporary file and passes that path to a loader; defaults to UnstructuredFileLoader; can supply loader such as PyPDFLoader via loader_func",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/google_cloud_storage_file.ipynb_0_3358",
+      "verdict": "partial"
+    },
+    {
+      "claim": "LlamaIndex GCSReader parses files with SimpleDirectoryReader and supports custom file extractors",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-gcs/llama_index/readers/gcs/base.py_950_10202",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LlamaIndex GCSReader is Python-only and not a LangChain.js solution",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-gcs/llama_index/readers/gcs/base.py_950_10202",
+      "verdict": "partial"
+    }
+  ],
+  "77410975": [
+    {
+      "claim": "CharacterTextSplitter example splits by characters, and from_tiktoken_encoder measures chunk size in tokens",
+      "cited_id": "langchain/docs/docs/how_to/split_by_token.ipynb_0_7093",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Use RecursiveCharacterTextSplitter.from_tiktoken_encoder for a hard token limit per chunk",
+      "cited_id": "langchain/docs/docs/how_to/split_by_token.ipynb_0_7093",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The stuff approach simply 'stuffs' all retrieved documents into the prompt",
+      "cited_id": "langchain-nextjs-template/data/DefaultRetrievalText.ts_7898_16370",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Map-reduce first summarizes each document individually (map), then consolidates the summaries into a final summary (reduce)",
+      "cited_id": "langchain/docs/docs/tutorials/summarization.ipynb_14440_21723",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For very long inputs, the reduce step recursively collapses summaries by partitioning them by a token limit until they fit",
+      "cited_id": "langchain/docs/docs/tutorials/summarization.ipynb_14440_21723",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The example uses 14 chunks and a token_max of 1,000, requiring extra collapse calls before the final summary",
+      "cited_id": "langchain/docs/docs/versions/migrating_chains/map_reduce_chain.ipynb_14591_21984",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The legacy MapReduceChain is deprecated in favor of the LangGraph map-reduce implementation",
+      "cited_id": "langchain/libs/langchain/langchain/chains/mapreduce.py_0_4092",
+      "verdict": "supported"
+    }
+  ],
+  "77438980": [
+    {
+      "claim": "AzureSearch takes an embedding_function and an optional fields list, so you can define your own schema",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_19617_26731",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the custom schema example, vector field dimensions are set via vector_search_dimensions=len(embedding_function(\"Text\"))",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_19617_26731",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Using the same pattern with your model should make the index dimension match its output",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_19617_26731",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The vector field in that example uses the profile myHnswProfile",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_19617_26731",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notebook's default setup creates embeddings with OpenAIEmbeddings or AzureOpenAIEmbeddings and passes embeddings.embed_query as the embedding_function",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_0_6995",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notebook notes the integration module provides a default schema",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_0_6995",
+      "verdict": "supported"
+    }
+  ],
+  "77446419": [
+    {
+      "claim": "Constructor callbacks are scoped only to the object they are defined on and not inherited by children",
+      "cited_id": "langchain/docs/docs/concepts.mdx_41904_51348",
+      "verdict": "supported"
+    },
+    {
+      "claim": "on_llm_end is an LLM event that fires 'When an llm OR chat model ends'",
+      "cited_id": "langchain/docs/docs/concepts.mdx_41904_51348",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The working example attaches the handler to both the model (OpenAI) and the chain (LLMChain) via callbacks: [handler]",
+      "cited_id": "langchainjs/examples/src/callbacks/console_handler.ts_0_835",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Request-time callbacks are inherited by child objects",
+      "cited_id": "langchain/docs/docs/concepts.mdx_41904_51348",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The documented signature is `async def on_llm_end(self, response: LLMResult, **kwargs: Any)`",
+      "cited_id": "langchain/docs/docs/how_to/callbacks_async.ipynb_0_7327",
+      "verdict": "supported"
+    }
+  ],
+  "77464554": [
+    {
+      "claim": "The excerpts show split_documents is used to produce the list passed to add_documents, as in text_splitter.split_documents(documents) followed by vector_store.add_documents(documents=docs)",
+      "cited_id": "langchain/docs/docs/integrations/retrievers/azure_ai_search.ipynb_7250_12880",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The split_documents output is printed as Document objects with page_content and metadata",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azure_cosmos_db_no_sql.ipynb_0_6908",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AzureSearch is imported from langchain_community.vectorstores.azuresearch",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/azuresearch.ipynb_0_6995",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The community AzureOpenAIEmbeddings is deprecated in favor of langchain_openai.AzureOpenAIEmbeddings",
+      "cited_id": "langchain/libs/community/langchain_community/embeddings/azure_openai.py_0_7435",
+      "verdict": "supported"
+    }
+  ],
+  "77470249": [
+    {
+      "claim": "FAISS takes an embedding function, and Embeddings objects are the expected type",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_2051_10551",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Docs use OpenAIEmbeddings in examples, and the setup note says the key is needed because we want to use OpenAIEmbeddings",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The key requirement comes from using that embeddings class, not from FAISS itself",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Docs show HuggingFaceEmbeddings(model_name=\"all-MiniLM-L6-v2\") used with FAISS serialization",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Searching by vector requires computing a query embedding first (aembed_query, then asimilarity_search_by_vector)",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "supported"
+    },
+    {
+      "claim": "save_local and load_local let you reload an index instead of rebuilding it, which addresses slow loading",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Serializing only the FAISS index (serialize_to_bytes) yields a much smaller payload than pickling the whole object and can be stored in a database like SQL",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/faiss_async.ipynb_0_6942",
+      "verdict": "supported"
+    }
+  ],
+  "77533040": [
+    {
+      "claim": "The signature of Chroma is collection_name, then embedding_function, then persist_directory (first positional arg is collection_name)",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs pass persist_directory and embedding_function as keyword arguments",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The docs pass persist_directory and embedding_function as keyword arguments",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/chroma.ipynb_0_6483",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The langchain.vectorstores Chroma is the deprecated community version, deprecated in favor of langchain_chroma.Chroma",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs use `from langchain_chroma import Chroma`",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    }
+  ],
+  "77536364": [
+    {
+      "claim": "FewShotPromptTemplate takes examples, example_prompt, prefix, suffix, example_separator, and input_variables",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/few_shot.py_0_8373",
+      "verdict": "supported"
+    },
+    {
+      "claim": "format joins prefix, formatted examples, and suffix with example_separator, skipping empty pieces",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/few_shot_with_templates.py_0_7724",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Each example dict is passed to example_prompt.format(**example), so every example must contain the variables example_prompt uses",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/few_shot_with_templates.py_0_7724",
+      "verdict": "partial"
+    },
+    {
+      "claim": "You must provide either examples or example_selector, not both",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/few_shot.py_0_8373",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With validate_template off, input_variables is inferred from prefix and suffix minus partial variables; with it on, the template is checked against input_variables",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/few_shot.py_0_8373",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A FewShotPromptTemplate test uses prefix, suffix, and example_separator=\"\\n\" and shows the resulting formatted string",
+      "cited_id": "langchain/libs/core/tests/unit_tests/prompts/test_few_shot.py_0_7511",
+      "verdict": "supported"
+    }
+  ],
+  "77561864": [
+    {
+      "claim": "PyPDFium2Loader loads a local file and returns Document objects with page_content and metadata",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/pypdfium2.ipynb_0_7315",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LlamaIndex example wraps a query function as Tool(name, func=lambda q: index.query(q), description) and passes the list to initialize_agent with agent='zero-shot-react-description'",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-web/llama_index/readers/web/beautiful_soup_web/README.md_0_3346",
+      "verdict": "supported"
+    },
+    {
+      "claim": "README notes you should change the tool description to match your use case",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-web/llama_index/readers/web/beautiful_soup_web/README.md_0_3346",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Google Drive notebook shows the same initialize_agent(tools=..., llm=..., agent=AgentType...) call",
+      "cited_id": "langchain/docs/docs/integrations/tools/google_drive.ipynb_0_6281",
+      "verdict": "supported"
+    },
+    {
+      "claim": "create_react_agent takes a sequence of BaseTool objects and requires tools, tool_names, and agent_scratchpad in the prompt",
+      "cited_id": "langchain/libs/langchain/langchain/agents/react/agent.py_0_5101",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The only indexing example is LlamaIndex's VectorStoreIndex.from_documents(documents)",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-web/llama_index/readers/web/beautiful_soup_web/README.md_0_3346",
+      "verdict": "supported"
+    }
+  ],
+  "77569490": [
+    {
+      "claim": "The documented import path for SQLDatabaseChain is `from langchain_community.utilities import SQLDatabase` and `from langchain_experimental.sql import SQLDatabaseChain`",
+      "cited_id": "langchain/cookbook/sql_db_qa.mdx_0_5328",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The documented SQLDatabase class comes from langchain_community.utilities",
+      "cited_id": "langchain/cookbook/sql_db_qa.mdx_0_5328",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpts show SQLDatabaseChain.from_llm(llm, db, ...) as the constructor pattern",
+      "cited_id": "langchain/cookbook/sql_db_qa.mdx_0_5328",
+      "verdict": "supported"
+    }
+  ],
+  "77625508": [
+    {
+      "claim": "Verbose mode adds print statements for \"important\" events in a chain",
+      "cited_id": "langchain/docs/docs/how_to/debugging.ipynb_0_7004",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Debug mode adds logging for all events",
+      "cited_id": "langchain/docs/docs/how_to/debugging.ipynb_0_7004",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangSmith tracing logs events for visualization",
+      "cited_id": "langchain/docs/docs/how_to/debugging.ipynb_0_7004",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The debugging guide has a section titled `set_debug` and `set_verbose` for printing intermediate steps in notebooks or scripts",
+      "cited_id": "langchain/docs/docs/how_to/debugging.ipynb_0_7004",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A chain's verbose value defaults to the global value, accessible via langchain.globals.get_verbose()",
+      "cited_id": "langchain/libs/langchain/langchain/chains/openai_functions/extraction.py_0_7390",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With LCEL, all steps are automatically logged to LangSmith",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_0_9644",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Setting LANGCHAIN_TRACING_V2=true and LANGCHAIN_API_KEY enables LangSmith tracing",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_0_9644",
+      "verdict": "supported"
+    }
+  ],
+  "77644218": [
+    {
+      "claim": "The class checks isinstance(embedding, Embeddings) and warns when it isn't one",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/pinecone.py_1163_9654",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The class falls back to calling the function directly when the embedding isn't an Embeddings instance (callable path still works)",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/pinecone.py_1163_9654",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The class is deprecated since 0.0.18, scheduled for removal in 1.0, and points to langchain_pinecone.Pinecone as replacement",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/pinecone.py_1163_9654",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The documented pattern with the newer package is PineconeVectorStore(index=index, embedding=OpenAIEmbeddings())",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_0_7087",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The embedding argument must not be None",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_0_7087",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Install the package with pip install -qU langchain-pinecone",
+      "cited_id": "langchain/libs/partners/pinecone/langchain_pinecone/vectorstores.py_0_7087",
+      "verdict": "supported"
+    }
+  ],
+  "77714704": [
+    {
+      "claim": "LangChain's Chroma integration takes persist_directory, described as 'where to save data locally'",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/chroma.ipynb_0_6483",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chroma's client persists with chromadb.PersistentClient(path=\"./chroma_db\") and get_or_create_collection(\"quickstart\")",
+      "cited_id": "llama_index/docs/docs/examples/vector_stores/ChromaIndexDemo.ipynb_6841_12880",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Stored embeddings can be loaded directly without loading documents or creating a new index, using VectorStoreIndex.from_vector_store(vector_store, storage_context=storage_context)",
+      "cited_id": "llama_index/docs/docs/understanding/storing/storing.md_0_4924",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Pass the same embedding model used originally, since the stored vectors were produced with it",
+      "cited_id": "llama_index/docs/docs/understanding/storing/storing.md_0_4924",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Use get_or_create_collection instead of create_collection so the collection isn't recreated each run",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/getting-started.md_0_6979",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chroma's guide suggests upsert instead of add so the same documents aren't added every time",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/getting-started.md_0_6979",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Multiple in-memory clients can overwrite each other's work, so keep only one client per path",
+      "cited_id": "llama_index/docs/docs/examples/vector_stores/ChromaIndexDemo.ipynb_6841_12880",
+      "verdict": "supported"
+    }
+  ],
+  "77719933": [
+    {
+      "claim": "The cookbook creates the store with MongoDBAtlasVectorSearch.from_connection_string(...), passing connection_string, namespace, embedding, index_name, and text_key=\"fullplot\"",
+      "cited_id": "langchain/cookbook/mongodb-langchain-cache-memory.ipynb_6565_13447",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The cookbook renames its embedding field to \"embedding\" because LangChain requires it",
+      "cited_id": "langchain/cookbook/mongodb-langchain-cache-memory.ipynb_6565_13447",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The default expects an embedding field named `embedding` and a text field named `text`, and the store should be initialized with field names matching your index and collection schema",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/mongodb_atlas.ipynb_0_7374",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The vector index's numDimensions should match your embedding size, e.g. 1536 for default OpenAI embeddings",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/vectorstores/mongodb_atlas.ipynb_0_7374",
+      "verdict": "supported"
+    }
+  ],
+  "77753658": [
+    {
+      "claim": "Install langchain-community and llama-cpp-python, then point ChatLlamaCpp at a local model file (with code example)",
+      "cited_id": "langchain/docs/docs/integrations/chat/llamacpp.ipynb_0_6978",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpt uses Hermes-2-Pro-Llama-3-8B from NousResearch",
+      "cited_id": "langchain/docs/docs/integrations/chat/llamacpp.ipynb_0_6978",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpt recommends a model fine-tuned for tool calling for the full feature set",
+      "cited_id": "langchain/docs/docs/integrations/chat/llamacpp.ipynb_0_6978",
+      "verdict": "supported"
+    },
+    {
+      "claim": "JS: install node-llama-cpp@2 and pass the path to a local model to the LlamaCpp module",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/llms/llama_cpp.mdx_0_6106",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The JS option is Node.js only",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/llms/llama_cpp.mdx_0_6106",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Llama 2 weights require requesting access from Meta AI, who then send a download URL; the JS guide describes this step",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/llms/llama_cpp.mdx_0_6106",
+      "verdict": "supported"
+    }
+  ],
+  "77759618": [],
+  "77785558": [
+    {
+      "claim": "The snippet passes azureOpenAIApiKey and azureOpenAIBasePath; if these are literal placeholders they would not match the resource, and the excerpts don't say how the base path is used in the URL",
+      "cited_id": "langchainjs/libs/langchain-openai/src/embeddings.ts_2028_9881",
+      "verdict": "partial"
+    },
+    {
+      "claim": "OpenAIEmbeddings throws 'Azure OpenAI API instance name not found' unless an instance name or azureOpenAIBasePath is set",
+      "cited_id": "langchainjs/libs/langchain-openai/src/embeddings.ts_2028_9881",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The class reads azureOpenAIApiDeploymentName and requires it to be set",
+      "cited_id": "langchainjs/libs/langchain-openai/src/embeddings.ts_2028_9881",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Python wrapper documents that the deployment name is included in the base client URL as /deployments/{azure_deployment}",
+      "cited_id": "langchain/libs/partners/openai/langchain_openai/embeddings/azure.py_0_8542",
+      "verdict": "supported"
+    }
+  ],
+  "77797689": [
+    {
+      "claim": "The base URL is shown as https://yoursite.atlassian.com/wiki, so /wiki/home should not be added",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/confluence.ipynb_0_4859",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The base URL must end with /wiki",
+      "cited_id": "llama_index/llama-index-integrations/readers/llama-index-readers-confluence/README.md_0_5077",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Suffix the username with your domain name (a reporter's comment appended to this document)",
+      "cited_id": "langchainjs/docs/core_docs/docs/integrations/document_loaders/web_loaders/confluence.mdx_0_874",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "space_key is found in the page URL (so use the URL value rather than the display name)",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/confluence.ipynb_0_4859",
+      "verdict": "supported"
+    }
+  ],
+  "77828572": [
+    {
+      "claim": "ChatPromptTemplate produces a ChatPromptValue whose messages are SystemMessage, HumanMessage, AIMessage, HumanMessage",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_27425_36259",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chat models \"take an array of messages as input and return a message\"",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_9646_19290",
+      "verdict": "supported"
+    },
+    {
+      "claim": "String-in/string-out LLMs given messages have them \"formatted into a string under the hood\"",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_9646_19290",
+      "verdict": "supported"
+    },
+    {
+      "claim": "format_messages(...) returns the list of messages",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_27425_36259",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "A prompt template's output \"can also be cast to a string or an array of messages\"",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_9646_19290",
+      "verdict": "supported"
+    }
+  ],
+  "77868284": [
+    {
+      "claim": "HuggingFaceHub in langchain_community is deprecated, replacement is langchain_huggingface.HuggingFaceEndpoint",
+      "cited_id": "langchain/libs/community/langchain_community/llms/huggingface_hub.py_0_5363",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HuggingFaceEndpoint needs the HUGGINGFACEHUB_API_TOKEN env var or huggingfacehub_api_token parameter",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py_0_7625",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ChatHuggingFace docstring says it works with HuggingFaceTextGenInference, HuggingFaceEndpoint, HuggingFaceHub, and HuggingFacePipeline LLMs",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/chat_models/huggingface.py_4395_13134",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The ChatHuggingFace example imports both HuggingFaceEndpoint and ChatHuggingFace from langchain_huggingface",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/chat_models/huggingface.py_4395_13134",
+      "verdict": "supported"
+    },
+    {
+      "claim": "HuggingFaceEndpoint can target a self-hosted server through endpoint_url, as in the http://localhost:8010/ example",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py_0_7625",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpts describe endpoint_url as a text-generation-inference instance base URL",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/huggingface_endpoint.py_0_7625",
+      "verdict": "partial"
+    }
+  ],
+  "77883233": [
+    {
+      "claim": "langchain.vectorstores only forwards FAISS to the community package via a deprecated lookup (DEPRECATED_LOOKUP = {\"FAISS\": \"langchain_community.vectorstores\"})",
+      "cited_id": "langchain/libs/langchain/langchain/vectorstores/faiss.py_0_606",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Correct import is `from langchain_community.vectorstores import FAISS`",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_2051_10551",
+      "verdict": "supported"
+    },
+    {
+      "claim": "langchain_community/vectorstores/faiss.py is a module that defines the FAISS class",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_0_2048",
+      "verdict": "partial"
+    },
+    {
+      "claim": "langchain_community/vectorstores/faiss.py is a module that defines the FAISS class",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_2051_10551",
+      "verdict": "supported"
+    },
+    {
+      "claim": "from_texts is used as a method on the FAISS class, e.g. FAISS.from_texts(texts, FakeEmbeddings()), not as a module-level function",
+      "cited_id": "langchain/libs/community/tests/unit_tests/vectorstores/test_faiss.py_0_7310",
+      "verdict": "supported"
+    },
+    {
+      "claim": "FAISS requires faiss-cpu (or faiss-gpu); on ImportError install with pip install faiss-cpu",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_0_2048",
+      "verdict": "supported"
+    },
+    {
+      "claim": "FAISS requires faiss-cpu (or faiss-gpu); on ImportError install with pip install faiss-cpu",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/faiss.py_2051_10551",
+      "verdict": "supported"
+    }
+  ],
+  "77910495": [
+    {
+      "claim": "llama.cpp, gpt4all, Ollama, and llamafile are listed as frameworks for running open-source LLMs on consumer hardware",
+      "cited_id": "langchain/docs/docs/how_to/local_llms.ipynb_0_6669",
+      "verdict": "supported"
+    },
+    {
+      "claim": "llamafile bundles model weights and everything needed to run the model into a single file, with no additional installation steps",
+      "cited_id": "langchain/docs/docs/how_to/local_llms.ipynb_0_6669",
+      "verdict": "supported"
+    },
+    {
+      "claim": "OpenLLM can be installed with pip install openllm",
+      "cited_id": "langchain/docs/docs/integrations/providers/openllm.mdx_0_1779",
+      "verdict": "supported"
+    },
+    {
+      "claim": "OpenLLM wrapper can load a model in the current Python process, e.g. OpenLLM(model_name=\"dolly-v2\", model_id='databricks/dolly-v2-7b'), or connect to a server",
+      "cited_id": "langchain/docs/docs/integrations/providers/openllm.mdx_0_1779",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangChain's Ollama integration is installed with pip install langchain-ollama and used via OllamaLLM or ChatOllama",
+      "cited_id": "langchain/docs/docs/integrations/providers/ollama.mdx_0_2217",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Ollama must be set up and running as a local instance, which starts as a background service",
+      "cited_id": "langchain/docs/docs/integrations/providers/ollama.mdx_0_2217",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Models are fetched with `ollama pull` from the model library (and excerpts don't cover offline cluster or local .bin loading)",
+      "cited_id": "langchain/docs/docs/integrations/providers/ollama.mdx_0_2217",
+      "verdict": "supported"
+    }
+  ],
+  "77946231": [
+    {
+      "claim": "UnstructuredPowerPointLoader handles both .ppt and .pptx files and is imported from langchain_community.document_loaders",
+      "cited_id": "langchain/libs/community/langchain_community/document_loaders/powerpoint.py_0_2508",
+      "verdict": "supported"
+    },
+    {
+      "claim": "If magic can't be imported, the loader falls back to checking the file extension",
+      "cited_id": "langchain/libs/community/langchain_community/document_loaders/powerpoint.py_0_2508",
+      "verdict": "supported"
+    },
+    {
+      "claim": ".ppt files need unstructured 0.4.11 or later; .pptx files have no such check in the loader code",
+      "cited_id": "langchain/libs/community/langchain_community/document_loaders/powerpoint.py_0_2508",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Running partitioning locally requires system packages such as libmagic, poppler, tesseract, with the Python extra langchain-unstructured[local]",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/unstructured_file.ipynb_0_6645",
+      "verdict": "supported"
+    },
+    {
+      "claim": "By default langchain-unstructured offloads partitioning to the Unstructured API, which requires an API key and avoids local system dependencies",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/unstructured_file.ipynb_0_6645",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The notebook lists the API-compatible install as langchain-unstructured unstructured-client unstructured \"unstructured[pdf]\" python-magic",
+      "cited_id": "langchain/docs/docs/integrations/document_loaders/unstructured_file.ipynb_0_6645",
+      "verdict": "supported"
+    }
+  ],
+  "77947395": [
+    {
+      "claim": "Partner-package HuggingFacePipeline is a BaseLLM subclass with from_model_id, accepts a pipeline directly, and supports text-generation, text2text-generation, summarization, translation",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/huggingface_pipeline.py_0_9265",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Partner-package HuggingFacePipeline is a BaseLLM subclass with from_model_id, accepts a pipeline directly, and supports text-generation, text2text-generation, summarization, translation",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/__init__.py_0_272",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Community HuggingFacePipeline is deprecated since 0.0.37 with langchain_huggingface.HuggingFacePipeline as replacement",
+      "cited_id": "langchain/libs/community/langchain_community/llms/huggingface_pipeline.py_0_9289",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Integration tests show from_model_id, device_map=auto, OpenVINO backend options, and init with a pipeline object",
+      "cited_id": "langchain/libs/community/tests/integration_tests/llms/test_huggingface_pipeline.py_0_4362",
+      "verdict": "supported"
+    },
+    {
+      "claim": "SelfHostedHuggingFaceLLM runs Hugging Face pipelines on remote hardware via runhouse",
+      "cited_id": "langchain/libs/community/langchain_community/llms/self_hosted_hugging_face.py_0_7697",
+      "verdict": "supported"
+    },
+    {
+      "claim": "JSONFormer notebook wraps local Hugging Face pipeline models for structured JSON decoding and is marked experimental",
+      "cited_id": "langchain/docs/docs/integrations/llms/jsonformer_experimental.ipynb_0_6410",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Working examples pass the pipeline as a keyword, HuggingFacePipeline(pipeline=pipe)",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/__init__.py_0_272",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "Working examples pass the pipeline as a keyword, HuggingFacePipeline(pipeline=pipe)",
+      "cited_id": "langchain/libs/partners/huggingface/langchain_huggingface/llms/huggingface_pipeline.py_0_9265",
+      "verdict": "supported"
+    }
+  ],
+  "77981098": [
+    {
+      "claim": "search_kwargs is typed as Dict[str, Any], with defaults for k, score_threshold, and distance_threshold",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/redis/base.py_52619_56459",
+      "verdict": "supported"
+    },
+    {
+      "claim": "For similarity_distance_threshold, the retriever reads self.search_kwargs[\"distance_threshold\"], which would fail on a string",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/redis/base.py_52619_56459",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The retriever forwards search_kwargs to similarity_search for the similarity and similarity_distance_threshold search types",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/redis/base.py_52619_56459",
+      "verdict": "supported"
+    },
+    {
+      "claim": "similarity_search_by_vector accepts filter: Optional[RedisFilterExpression] and distance_threshold",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/redis/base.py_34045_44181",
+      "verdict": "supported"
+    },
+    {
+      "claim": "similarity_search_with_score accepts filter: Optional[RedisFilterExpression] and distance_threshold",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/redis/base.py_25476_34039",
+      "verdict": "partial"
+    }
+  ],
+  "77990896": [
+    {
+      "claim": "Instructor embeddings rely on the Instructor and SentenceTransformers (2.2.2) pip packages, installed with `pip install InstructorEmbedding` and `pip install -U sentence-transformers==2.2.2`",
+      "cited_id": "llama_index/docs/docs/examples/embeddings/huggingface.ipynb_0_7156",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The LangChain wrapper's own install hint for sentence_transformers is `pip install sentence-transformers`",
+      "cited_id": "langchain/libs/community/langchain_community/embeddings/huggingface.py_0_9358",
+      "verdict": "partial"
+    }
+  ],
+  "78005051": [
+    {
+      "claim": "NebulaGraphStore is in the separate integration package llama-index-graph-stores-nebula, whose __init__.py exports it from llama_index.graph_stores.nebula",
+      "cited_id": "llama_index/llama-index-integrations/graph_stores/llama-index-graph-stores-nebula/llama_index/graph_stores/nebula/__init__.py_0_240",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Example notebooks install only ipython-ngql nebula3-python and then import NebulaGraphStore from llama_index.graph_stores.nebula",
+      "cited_id": "llama_index/llama-index-integrations/graph_stores/...",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "Example notebooks install only ipython-ngql nebula3-python and then import NebulaGraphStore from llama_index.graph_stores.nebula",
+      "cited_id": "llama_index/docs/docs/examples/query_engine/knowledge_graph_query_engine.ipynb_6867_13800",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The legacy package exposes NebulaGraphStore via from llama_index.legacy.graph_stores.nebulagraph import NebulaGraphStore",
+      "cited_id": "llama_index/llama-index-legacy/llama_index/legacy/graph_stores/__init__.py_0_498",
+      "verdict": "supported"
+    }
+  ],
+  "78023380": [
+    {
+      "claim": "The class is spelled BaseOutputParser and is imported from langchain_core.output_parsers (from langchain_core.output_parsers import BaseOutputParser)",
+      "cited_id": "langchain/libs/langchain/langchain/output_parsers/structured.py_0_3147",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The same correct spelling and import path appear in the v0.3 example",
+      "cited_id": "langchain/docs/docs/versions/v0_3/index.mdx_9902_12587",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The v0.3 migration guide says langchain-cli migrate can update deprecated LangChain imports and may need to be run twice",
+      "cited_id": "langchain/docs/docs/versions/v0_3/index.mdx_9902_12587",
+      "verdict": "supported"
+    }
+  ],
+  "78023750": [
+    {
+      "claim": "Excerpts describe storing embedded document splits in a vector store, then embedding the query and finding stored splits with the most similar embeddings",
+      "cited_id": "langchain/docs/docs/tutorials/rag.ipynb_14698_22145",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Similarity search 'will take incoming documents, create an embedding of them, and then find all documents with the most similar embedding'",
+      "cited_id": "langchain/docs/docs/how_to/vectorstores.mdx_0_5549",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Embeddings are created with a dedicated embedding class such as OpenAIEmbeddings()",
+      "cited_id": "langchain/docs/docs/how_to/vectorstores.mdx_0_5549",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the RAG flow, retrieved documents and the original question are passed to a model, which returns the answer",
+      "cited_id": "langchain/docs/docs/tutorials/rag.ipynb_38564_47341",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "Retrieved context and the query 'go to the LLM along with a prompt'",
+      "cited_id": "llama_index/docs/docs/getting_started/concepts.md_0_6688",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Once data is indexed you will almost always want to store the index and metadata to avoid re-indexing",
+      "cited_id": "llama_index/docs/docs/getting_started/concepts.md_0_6688",
+      "verdict": "supported"
+    }
+  ],
+  "78052517": [
+    {
+      "claim": "ConversationChain checks that prompt input variables exactly match memory keys plus input key, raising ValueError if set(memory_keys + [input_key]) != set(prompt_variables)",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversation/base.py_0_5550",
+      "verdict": "supported"
+    },
+    {
+      "claim": "ConversationBufferMemory supplies `history` and input key is `input`, but the prompt also declares `daily_context`, which isn't covered so validation fails",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversation/base.py_0_5550",
+      "verdict": "partial"
+    },
+    {
+      "claim": "ConversationChain is deprecated since 0.2.7 in favor of RunnableWithMessageHistory, with removal planned for 1.0",
+      "cited_id": "langchain/libs/langchain/langchain/chains/conversation/base.py_0_5550",
+      "verdict": "supported"
+    }
+  ],
+  "78115486": [
+    {
+      "claim": "An embedding model turns text into a vector, and similar texts end up close together in vector space, enabling semantic search",
+      "cited_id": "langchain/docs/docs/how_to/embed_text.mdx_0_4501",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In LlamaIndex, the embedding model embeds the documents during index construction and embeds the query at query time",
+      "cited_id": "llama_index/docs/docs/module_guides/models/embeddings.md_0_8629",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The LLM is a separate component that generates the response, e.g., retrieved nodes and chat history are passed to an LLM to write a response",
+      "cited_id": "llama_index/docs/docs/examples/pipeline/query_pipeline_memory.ipynb_0_7264",
+      "verdict": "supported"
+    }
+  ],
+  "78173243": [
+    {
+      "claim": "from_existing_graph takes a single node_label and one list of text_node_properties, and creates or uses one index per call",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/neo4j_vector.py_51514_60281",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Its embedding step only selects nodes matching that one label",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/neo4j_vector.py_51514_60281",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The default retrieval query only returns the properties listed in text_node_properties",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/neo4j_vector.py_51514_60281",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The OpenAI cookbook handles multiple entity types by calling from_existing_graph once per type, each with its own index_name and node_label, in a loop",
+      "cited_id": "openai-cookbook/examples/RAG_with_graph_db.ipynb_13485_20666",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Neo4jVector accepts a retrieval_query parameter for customizing retrieval with Cypher",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/neo4j_vector.py_14179_23786",
+      "verdict": "supported"
+    }
+  ],
+  "78188862": [
+    {
+      "claim": "The excerpts describe collection_metadata as \"Collection configurations\"",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The where filter matches against each document's metadata, which comes from Document.metadata",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The Document example shows Document(page_content=\"foo\", metadata={\"baz\": \"bar\"})",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    }
+  ],
+  "78213463": [
+    {
+      "claim": "Chat models take a series of messages as input and return an AI-written message as output.",
+      "cited_id": "openai-cookbook/examples/How_to_format_inputs_to_ChatGPT_models.ipynb_0_7501",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The examples pass the full messages list in each request.",
+      "cited_id": "openai-cookbook/examples/How_to_format_inputs_to_ChatGPT_models.ipynb_0_7501",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A conversation is built by alternating user and assistant messages.",
+      "cited_id": "openai-cookbook/examples/How_to_format_inputs_to_ChatGPT_models.ipynb_0_7501",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The agent example appends each new result to the same messages array and resends it on every loop iteration.",
+      "cited_id": "openai-cookbook/examples/How_to_build_an_agent_with_the_node_sdk.mdx_8169_16414",
+      "verdict": "supported"
+    }
+  ],
+  "78256389": [
+    {
+      "claim": "Chroma's EmbeddingFunction protocol expects a __call__ with signature (self, input), and the example shows def __call__(self, input: Documents) -> Embeddings",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/guides/embeddings.md_0_5304",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The LangChain-to-Chroma bridge in the excerpts defines __call__(self, input: Documents), so it isn't the source",
+      "cited_id": "chroma/chromadb/utils/embedding_functions/chroma_langchain_embedding_function.py_0_2950",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangChain's Chroma class takes a LangChain Embeddings object as embedding_function",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangChain's Chroma class calls the embedding function's embed_documents and embed_query methods",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "unsupported"
+    },
+    {
+      "claim": "LangChain's Chroma class calls the embedding function's embed_documents and embed_query methods",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_31944_40606",
+      "verdict": "supported"
+    },
+    {
+      "claim": "LangChain's Chroma class takes a LangChain Embeddings object as embedding_function",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_31944_40606",
+      "verdict": "unsupported"
+    }
+  ],
+  "78268258": [
+    {
+      "claim": "The community Chroma class types the embedding_function argument as Optional[Embeddings]",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The partner Chroma class documents embedding_function as Embeddings",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_4107_13535",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chroma code calls embed_documents on the embedding object and embed_query for MMR search",
+      "cited_id": "langchain/libs/partners/chroma/langchain_chroma/vectorstores.py_31944_40606",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The langchain_community Chroma class is deprecated since 0.2.9 and points to langchain_chroma.Chroma as its replacement",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    }
+  ],
+  "78270250": [
+    {
+      "claim": "The LangChain embeddings guide starts with the install step of llama-index-embeddings-langchain",
+      "cited_id": "llama_index/docs/docs/examples/embeddings/Langchain.ipynb_0_2555",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The guide imports LangchainEmbedding from llama_index.embeddings.langchain",
+      "cited_id": "llama_index/docs/docs/examples/embeddings/Langchain.ipynb_0_2555",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Core embedding utilities raise an ImportError asking to run pip install llama-index-embeddings-langchain if a LangChain embedding is passed and the package is missing",
+      "cited_id": "llama_index/llama-index-core/llama_index/core/embeddings/utils.py_0_5305",
+      "verdict": "supported"
+    }
+  ],
+  "78307073": [
+    {
+      "claim": "create_structured_chat_agent requires the prompt to include tools, tool_names, and agent_scratchpad, and raises ValueError if any are missing",
+      "cited_id": "langchain/libs/langchain/langchain/agents/structured_chat/base.py_5666_10830",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The agent parses LLM output with JSONAgentOutputParser, and the documented prompt asks the model to reply with a JSON blob containing action and action_input keys",
+      "cited_id": "langchain/libs/langchain/langchain/agents/structured_chat/base.py_5666_10830",
+      "verdict": "supported"
+    },
+    {
+      "claim": "By default the agent binds the stop sequence \"\\nObservation\" to avoid hallucinated observations",
+      "cited_id": "langchain/libs/langchain/langchain/agents/structured_chat/base.py_5666_10830",
+      "verdict": "supported"
+    }
+  ],
+  "78314415": [
+    {
+      "claim": "TextLoader is resolved through langchain.document_loaders via a deprecated lookup pointing to langchain_community.document_loaders",
+      "cited_id": "langchain/libs/langchain/langchain/document_loaders/text.py_0_629",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The DirectoryLoader doc imports TextLoader as `from langchain_community.document_loaders import TextLoader`",
+      "cited_id": "langchain/docs/docs/how_to/document_loader_directory.ipynb_0_6583",
+      "verdict": "supported"
+    },
+    {
+      "claim": "As of langchain-core 0.3.0, LangChain uses pydantic v2 internally; langchain.pydantic_v1 is a compatibility shim that should no longer be used; import from pydantic directly or pydantic.v1 if not yet upgraded",
+      "cited_id": "langchain/libs/langchain/langchain/pydantic_v1/main.py_0_923",
+      "verdict": "supported"
+    },
+    {
+      "claim": "As of langchain-core 0.3.0, LangChain uses pydantic v2 internally; langchain.pydantic_v1 is a compatibility shim that should no longer be used; import from pydantic directly or pydantic.v1 if not yet upgraded",
+      "cited_id": "langchain/libs/langchain/langchain/pydantic_v1/dataclasses.py_0_937",
+      "verdict": "supported"
+    }
+  ],
+  "78357062": [
+    {
+      "claim": "The error comes from the Chroma vector store constructor, which wraps import chromadb and import chromadb.config in a try block and raises this ImportError when the import fails",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Troubleshooting page covers an hnswlib build failure during pip install chromadb, with suggestions such as HNSWLIB_NO_NATIVE=1, Xcode tools on Mac, or linked steps on Windows",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Chroma requires SQLite greater than 3.35; the page suggests installing a newer Python 3.10, or using pysqlite3-binary on Linux",
+      "cited_id": "chroma/docs/docs.trychroma.com/pages/troubleshooting.md_0_3352",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Chroma class in langchain_community is deprecated since 0.2.9 and points to langchain_chroma.Chroma as its replacement",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/chroma.py_0_9468",
+      "verdict": "supported"
+    }
+  ],
+  "78394225": [
+    {
+      "claim": "The excerpts show a per-session store: a dictionary of InMemoryChatMessageHistory objects keyed by sessionId, created on first use",
+      "cited_id": "langchainjs/docs/core_docs/docs/versions/migrating_memory/chat_history.ipynb_0_7046",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The agent node reads the session ID from config.configurable and loads that session's history before calling the model",
+      "cited_id": "langchainjs/docs/core_docs/docs/versions/migrating_memory/chat_history.ipynb_0_7046",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The quickstart example wraps an agent executor with getMessageHistory, inputMessagesKey: \"input\", and historyMessagesKey: \"chat_history\", and invokes it with configurable: { sessionId }",
+      "cited_id": "langchainjs/examples/src/agents/quickstart.ts_0_4826",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The example uses one shared history object and notes that a real application needs a session ID per user",
+      "cited_id": "langchainjs/examples/src/agents/quickstart.ts_0_4826",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpts say the system must understand that \"it\" refers to the earlier topic (\"What are common ways of doing it?\")",
+      "cited_id": "langchain/docs/docs/tutorials/qa_chat_history.ipynb_6702_14350",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The fix is a sub-chain that rewrites the latest question as a standalone question using chat history, via createHistoryAwareRetriever with a prompt containing MessagesPlaceholder(\"chat_history\")",
+      "cited_id": "langchainjs/docs/core_docs/docs/tutorials/qa_chat_history.ipynb_6726_14133",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The fix is a sub-chain that rewrites the latest question as a standalone question using chat history, via createHistoryAwareRetriever with a prompt containing MessagesPlaceholder(\"chat_history\")",
+      "cited_id": "langchain/docs/docs/tutorials/qa_chat_history.ipynb_6702_14350",
+      "verdict": "partial"
+    }
+  ],
+  "78396549": [
+    {
+      "claim": "In the LCEL tutorial, model.invoke(messages) is the last line of a notebook cell and its AIMessage result is shown as the cell output",
+      "cited_id": "langchain/docs/docs/tutorials/llm_chain.ipynb_0_7148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs say the key should be set as the OPENAI_API_KEY environment variable, or passed directly via the openai_api_key parameter",
+      "cited_id": "langchain/docs/docs/integrations/retrievers/outline.ipynb_7084_11422",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs recommend LangSmith for inspecting what happens inside a chain or agent",
+      "cited_id": "langchain/docs/docs/tutorials/llm_chain.ipynb_0_7148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Setting LANGCHAIN_TRACING_V2 and LANGCHAIN_API_KEY logs runs so you can see whether a call happened and what it returned",
+      "cited_id": "langchain/docs/docs/tutorials/llm_chain.ipynb_0_7148",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The tutorial 'Build a Simple LLM Application with LCEL' covers the model, prompt templates, output parsers, and chaining",
+      "cited_id": "langchain/docs/docs/tutorials/llm_chain.ipynb_0_7148",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tutorial runs in a Jupyter notebook, where results display automatically",
+      "cited_id": "langchain/docs/docs/tutorials/llm_chain.ipynb_0_7148",
+      "verdict": "partial"
+    }
+  ],
+  "78409544": [
+    {
+      "claim": "create_sql_agent accepts prefix, suffix, and prompt parameters; prefix must contain top_k and dialect; prompt is mutually exclusive with prefix, suffix, and format_instructions",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The tutorial's SQL_PREFIX system prompt gives behavioral guidance such as 'Never query for all the columns from a specific table, only ask for the relevant columns given the question'",
+      "cited_id": "langchain/docs/docs/tutorials/sql_qa.ipynb_15418_22889",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The LangChain.js example builds a custom ChatPromptTemplate with a system prompt and partials dialect and top_k, then passes it to the agent",
+      "cited_id": "langchainjs/examples/src/use_cases/sql/agents/index.ts_0_3948",
+      "verdict": "supported"
+    }
+  ],
+  "78439451": [
+    {
+      "claim": "create_sql_agent accepts \"tool-calling\" and \"openai-tools\" agent types, and the docstring recommends \"tool-calling\" over the legacy \"openai-tools\" type",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "With \"tool-calling\", the LLM is expected to support tool calling",
+      "cited_id": "langchain/libs/community/langchain_community/agent_toolkits/sql/base.py_0_9416",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The excerpted example uses ChatOpenAI with agent_type=\"tool-calling\"",
+      "cited_id": "langchainjs/examples/src/use_cases/sql/agents/example_selector.ts_0_3771",
+      "verdict": "partial"
+    }
+  ],
+  "78481278": [
+    {
+      "claim": "HTMLHeaderTextSplitter takes a list of header tags/labels like (\"h1\", \"Header 1\") and can split from a URL (split_text_from_url) or a local file (split_text_from_file), which should be passed the file path",
+      "cited_id": "langchain/docs/docs/how_to/HTML_header_metadata_splitter.ipynb_6630_13837",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Each resulting chunk carries its header hierarchy in metadata, e.g. {'Header 1': ..., 'Header 2': ...}",
+      "cited_id": "langchain/docs/docs/how_to/HTML_header_metadata_splitter.ipynb_6630_13837",
+      "verdict": "supported"
+    },
+    {
+      "claim": "To constrain chunk sizes, HTMLHeaderTextSplitter is composed with RecursiveCharacterTextSplitter(chunk_size, chunk_overlap) using .split_documents on the header splits",
+      "cited_id": "langchain/docs/docs/how_to/HTML_header_metadata_splitter.ipynb_6630_13837",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A Document has pageContent (a string) and metadata (a record that can hold things like file name or id)",
+      "cited_id": "langchainjs/docs/core_docs/docs/concepts.mdx_19292_29815",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The splitter assumes headers sit above their associated text, so it can miss headers when HTML structure varies",
+      "cited_id": "langchain/docs/docs/how_to/HTML_header_metadata_splitter.ipynb_6630_13837",
+      "verdict": "supported"
+    }
+  ],
+  "78503492": [
+    {
+      "claim": "In the qa_chat_history example, the note says 'The `return` values of the node update the graph state'",
+      "cited_id": "langchain/docs/docs/tutorials/qa_chat_history.ipynb_14351_21952",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the multi-prompt example, `route_query` returns `{\"destination\": destination}`",
+      "cited_id": "langchain/docs/docs/versions/migrating_chains/multi_prompt_chain.ipynb_6711_11866",
+      "verdict": "supported"
+    },
+    {
+      "claim": "In the multi-prompt example, the conditional function `select_node` reads `state[\"destination\"]`",
+      "cited_id": "langchain/docs/docs/versions/migrating_chains/multi_prompt_chain.ipynb_6711_11866",
+      "verdict": "supported"
+    },
+    {
+      "claim": "`should_continue` in the tool-calling example is a conditional edge function reading from state, the same routing pattern as `check_internal_state` reading `state[\"internal_state\"]`",
+      "cited_id": "langchain/cookbook/tool_call_messages.ipynb_0_5773",
+      "verdict": "supported"
+    }
+  ],
+  "78545754": [
+    {
+      "claim": "A Milvus server URI such as http://localhost:19530 is recommended for large datasets",
+      "cited_id": "langchain/templates/rag-milvus/rag_milvus/chain.py_0_2427",
+      "verdict": "supported"
+    },
+    {
+      "claim": "host/port settings are valid connection options",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/milvus.py_0_5086",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The example shows collection_name and connection_args={'uri': URI} with from_documents",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/milvus.ipynb_0_6297",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Omitting collection_name uses the default 'LangChainCollection'",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/milvus.py_0_5086",
+      "verdict": "supported"
+    },
+    {
+      "claim": "add_documents on the store object adds items",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/milvus.ipynb_0_6297",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Reconnect by creating a Milvus object with the embedding function, same URI, and same collection name",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/milvus.ipynb_0_6297",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The RAG template sets drop_old=True",
+      "cited_id": "langchain/templates/rag-milvus/rag_milvus/chain.py_0_2427",
+      "verdict": "supported"
+    },
+    {
+      "claim": "drop_old defaults to False / drops the existing collection",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/milvus.py_0_5086",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The community milvus.py class is deprecated in favor of langchain_milvus.MilvusVectorStore",
+      "cited_id": "langchain/libs/community/langchain_community/vectorstores/milvus.py_0_5086",
+      "verdict": "supported"
+    }
+  ],
+  "78549270": [
+    {
+      "claim": "The docs call chat models with `invoke` on a list of messages, as in `llm.invoke(messages)` with a SystemMessage and a HumanMessage",
+      "cited_id": "langchain/docs/docs/integrations/chat/vllm.ipynb_0_6502",
+      "verdict": "supported"
+    },
+    {
+      "claim": "`invoke` returns a message object with `.content`, so `response.content` can stay the same",
+      "cited_id": "langchain/docs/docs/how_to/chat_models_universal_init.ipynb_0_5971",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The docs import message classes from `langchain_core.messages`",
+      "cited_id": "langchain/libs/core/langchain_core/prompts/chat.py_0_8398",
+      "verdict": "supported"
+    }
+  ],
+  "78599128": [
+    {
+      "claim": "Vector stores hold numeric vectors associated with text; a query is embedded as a vector and compared using similarity metrics to find related data",
+      "cited_id": "langchain/docs/docs/tutorials/retrievers.ipynb_0_7324",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The Supabase match_documents function filters with `where metadata @> filter` and orders by embedding distance",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/supabase.ipynb_0_6837",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Combining a metadata filter with vector ordering is a supported pattern",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/supabase.ipynb_0_6837",
+      "verdict": "supported"
+    },
+    {
+      "claim": "A SelfQueryRetriever wrapped around a Supabase vector store is demonstrated",
+      "cited_id": "langchain/docs/docs/integrations/retrievers/self_query/supabase_self_query.ipynb_0_6880",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The PGVector excerpt shows use_jsonb=True and the connection setup",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/pgvector.ipynb_0_6880",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The PGVector excerpt is truncated before the filter syntax, so it doesn't confirm that $in filters work",
+      "cited_id": "langchain/docs/docs/integrations/vectorstores/pgvector.ipynb_0_6880",
+      "verdict": "supported"
+    }
+  ],
+  "78656632": [
+    {
+      "claim": "The AzureOpenAI class is for text completion models; the Azure docs say that unless using gpt-3.5-turbo-instruct, you are probably looking for the chat completion page",
+      "cited_id": "langchain/docs/docs/integrations/llms/azure_openai.ipynb_0_7303",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Models like GPT-4 are chat models with a different interface and should be accessed via the AzureChatOpenAI class",
+      "cited_id": "langchain/docs/docs/integrations/llms/azure_openai.ipynb_0_7303",
+      "verdict": "supported"
+    },
+    {
+      "claim": "AzureChatOpenAI accepts deployment_name (alias azure_deployment), openai_api_version (alias api_version), openai_api_key (alias api_key), and azure_endpoint",
+      "cited_id": "langchain/libs/community/langchain_community/chat_models/azure_openai.py_641_9733",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The AzureOpenAI class in langchain_community is deprecated in favor of langchain_openai.AzureOpenAI",
+      "cited_id": "langchain/libs/community/langchain_community/llms/openai.py_28083_36751",
+      "verdict": "supported"
+    }
+  ],
+  "78314847": [
+    {
+      "claim": "The AzureOpenAI class in langchain_openai is a text completion LLM, and its excerpt shows no chat method",
+      "cited_id": "langchain/libs/partners/openai/langchain_openai/llms/azure.py_0_7775",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Use invoke on this class (as in second attempt)",
+      "cited_id": "langchain/libs/partners/openai/langchain_openai/llms/azure.py_0_7775",
+      "verdict": "partial"
+    },
+    {
+      "claim": "Docs state GPT-4 and similar models are chat models with a different interface, accessed via AzureChatOpenAI",
+      "cited_id": "langchain/docs/docs/integrations/llms/azure_openai.ipynb_0_7303",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Unless using gpt-3.5-turbo-instruct, you probably want the Azure chat page instead",
+      "cited_id": "langchain/docs/docs/integrations/llms/azure_openai.ipynb_0_7303",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Switch to AzureChatOpenAI for gpt-4 deployment keeping same endpoint, API version, deployment settings; AzureOpenAI only appropriate for completion models like gpt-3.5-turbo-instruct",
+      "cited_id": "langchain/docs/docs/integrations/llms/azure_openai.ipynb_0_7303",
+      "verdict": "partial"
+    },
+    {
+      "claim": "The langchain_community AzureOpenAI class is deprecated in favor of langchain_openai.AzureOpenAI",
+      "cited_id": "langchain/libs/community/langchain_community/llms/openai.py_28083_36751",
+      "verdict": "supported"
+    }
+  ]
+}

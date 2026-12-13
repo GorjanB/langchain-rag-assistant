@@ -1,0 +1,5 @@
+baseline (keyword search):
+Questions scored: 50
+Hit@10    (at least one correct page in top 10): 0.64
+Recall@10 (share of correct pages found in top 10): 0.16
+Recall@50 (share of correct pages found in top 50): 0.29

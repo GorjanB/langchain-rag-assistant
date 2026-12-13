@@ -1,0 +1,452 @@
+{
+  "76501723": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "75952371": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "no"
+    ],
+    "coverage": 0.16666666666666666
+  },
+  "75979420": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "yes"
+    ],
+    "coverage": 1.0
+  },
+  "76111075": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "partial"
+    ],
+    "coverage": 0.3333333333333333
+  },
+  "76184540": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76185221": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "yes"
+    ],
+    "coverage": 1.0
+  },
+  "76240871": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial",
+      "yes",
+      "no"
+    ],
+    "coverage": 0.625
+  },
+  "76244938": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "partial",
+      "partial"
+    ],
+    "coverage": 0.5
+  },
+  "76284412": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76407803": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "partial",
+      "no"
+    ],
+    "coverage": 0.16666666666666666
+  },
+  "76421734": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "yes"
+    ],
+    "coverage": 1.0
+  },
+  "76450328": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76451997": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76456041": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76525263": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76546004": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "partial"
+    ],
+    "coverage": 0.3333333333333333
+  },
+  "76554411": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "yes"
+    ],
+    "coverage": 1.0
+  },
+  "76633836": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial",
+      "partial"
+    ],
+    "coverage": 0.6666666666666666
+  },
+  "76779817": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76800148": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "76906469": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "partial"
+    ],
+    "coverage": 0.3333333333333333
+  },
+  "76941870": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.125
+  },
+  "76990736": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.125
+  },
+  "77011579": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77018045": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77089465": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "yes",
+      "no"
+    ],
+    "coverage": 0.6666666666666666
+  },
+  "77124499": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no",
+      "no"
+    ],
+    "coverage": 0.16666666666666666
+  },
+  "77178370": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77352103": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "no"
+    ],
+    "coverage": 0.25
+  },
+  "77465301": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "partial",
+      "no",
+      "partial"
+    ],
+    "coverage": 0.375
+  },
+  "77507520": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial"
+    ],
+    "coverage": 0.75
+  },
+  "77544292": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "partial",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.1
+  },
+  "77570745": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77683730": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "yes",
+      "no",
+      "partial"
+    ],
+    "coverage": 0.5
+  },
+  "77715526": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77782167": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "77844073": {
+    "abstained": false,
+    "verdicts": [
+      "yes"
+    ],
+    "coverage": 1.0
+  },
+  "78020395": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "78102745": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial"
+    ],
+    "coverage": 0.75
+  },
+  "78145421": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "partial",
+      "no"
+    ],
+    "coverage": 0.16666666666666666
+  },
+  "78153954": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "78155250": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "78171598": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "78216871": {
+    "abstained": true,
+    "verdicts": [
+      "no",
+      "no",
+      "no",
+      "no"
+    ],
+    "coverage": 0.0
+  },
+  "78366661": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial",
+      "no",
+      "no"
+    ],
+    "coverage": 0.375
+  },
+  "78485621": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "partial"
+    ],
+    "coverage": 0.75
+  },
+  "78489329": {
+    "abstained": false,
+    "verdicts": [
+      "no",
+      "partial",
+      "partial"
+    ],
+    "coverage": 0.3333333333333333
+  },
+  "78503869": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "no",
+      "no"
+    ],
+    "coverage": 0.3333333333333333
+  },
+  "78552532": {
+    "abstained": false,
+    "verdicts": [
+      "yes",
+      "no"
+    ],
+    "coverage": 0.5
+  },
+  "78574282": {
+    "abstained": false,
+    "verdicts": [
+      "partial",
+      "yes"
+    ],
+    "coverage": 0.75
+  }
+}
