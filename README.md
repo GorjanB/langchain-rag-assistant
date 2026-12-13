@@ -122,5 +122,4 @@ python src/pick_examples.py               # writes results/examples_test.md
 python src/extra_checks.py
 ```
 
-Use `dev` instead of `test` to run on the 50 practice questions. Total API spend for the
-whole project: [fill in from the Console usage page].
+Use `dev` instead of `test` to run on the 50 practice questions.
